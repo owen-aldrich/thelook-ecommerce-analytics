@@ -1,0 +1,158 @@
+{
+  "stage": "cleaning_transformation",
+  "status": "passed",
+  "validation_report_sha256": "6ad9fbdfac19cb7110d83a3fbfe4977f8c04033a9efe28fa58e9c1f39e86dded",
+  "sources": {
+    "orders": {
+      "file": "orders.csv",
+      "rows": 125226,
+      "columns": [
+        "order_id",
+        "user_id",
+        "status",
+        "gender",
+        "created_at",
+        "returned_at",
+        "shipped_at",
+        "delivered_at",
+        "num_of_item"
+      ],
+      "sha256_before": "6b710889a08cfad310e7b5939618715fb238280659c4e210fc23d925ca86175b",
+      "sha256_after": "6b710889a08cfad310e7b5939618715fb238280659c4e210fc23d925ca86175b",
+      "unchanged": true
+    },
+    "order_items": {
+      "file": "order_items.csv",
+      "rows": 181759,
+      "columns": [
+        "id",
+        "order_id",
+        "user_id",
+        "product_id",
+        "inventory_item_id",
+        "status",
+        "created_at",
+        "shipped_at",
+        "delivered_at",
+        "returned_at",
+        "sale_price"
+      ],
+      "sha256_before": "fe86c46cb0b947cbcedc8abc066c4458b0b577de8d72e116d965476d3b143355",
+      "sha256_after": "fe86c46cb0b947cbcedc8abc066c4458b0b577de8d72e116d965476d3b143355",
+      "unchanged": true
+    },
+    "products": {
+      "file": "products.csv",
+      "rows": 29120,
+      "columns": [
+        "id",
+        "cost",
+        "category",
+        "name",
+        "brand",
+        "retail_price",
+        "department",
+        "sku",
+        "distribution_center_id"
+      ],
+      "sha256_before": "66b85a3483bc2c90e1a0229817a700164a83b80b9525c76b330fadfcb1c800e6",
+      "sha256_after": "66b85a3483bc2c90e1a0229817a700164a83b80b9525c76b330fadfcb1c800e6",
+      "unchanged": true
+    }
+  },
+  "initial_findings": {},
+  "cleaning_actions": [
+    {
+      "table": "orders",
+      "column": "status",
+      "action": "strip edge whitespace",
+      "affected_rows": 0,
+      "reason": "Spasi tepi bukan bagian dari label status/kategori."
+    },
+    {
+      "table": "order_items",
+      "column": "status",
+      "action": "strip edge whitespace",
+      "affected_rows": 0,
+      "reason": "Spasi tepi bukan bagian dari label status/kategori."
+    },
+    {
+      "table": "products",
+      "column": "category",
+      "action": "strip edge whitespace",
+      "affected_rows": 0,
+      "reason": "Spasi tepi bukan bagian dari label status/kategori."
+    }
+  ],
+  "post_cleaning_validation": {
+    "orders.order_id.missing": 0,
+    "orders.created_at.missing": 0,
+    "orders.status.missing": 0,
+    "orders.num_of_item.missing": 0,
+    "orders.order_id.duplicate_rows": 0,
+    "order_items.id.missing": 0,
+    "order_items.order_id.missing": 0,
+    "order_items.product_id.missing": 0,
+    "order_items.sale_price.missing": 0,
+    "order_items.status.missing": 0,
+    "order_items.id.duplicate_rows": 0,
+    "products.id.missing": 0,
+    "products.category.missing": 0,
+    "products.id.duplicate_rows": 0,
+    "orders.order_id.integer_format_failures": 0,
+    "orders.num_of_item.integer_format_failures": 0,
+    "order_items.id.integer_format_failures": 0,
+    "order_items.order_id.integer_format_failures": 0,
+    "order_items.product_id.integer_format_failures": 0,
+    "products.id.integer_format_failures": 0,
+    "orders.unknown_status": 0,
+    "orders.status_whitespace": 0,
+    "order_items.unknown_status": 0,
+    "order_items.status_whitespace": 0,
+    "invalid_or_nonfinite_sale_prices": 0,
+    "zero_sale_prices": 0,
+    "negative_sale_prices": 0,
+    "timestamp_pattern_failures": 0,
+    "timestamp_calendar_parse_failures": 0,
+    "items_without_orders": 0,
+    "orders_without_items": 0,
+    "items_without_products": 0,
+    "order_item_count_mismatches": 0,
+    "order_item_status_mismatches": 0,
+    "product_category_whitespace": 0,
+    "product_category_case_collisions": 0
+  },
+  "skipped_checks": {},
+  "transformation": {
+    "rows_deleted": 0,
+    "values_imputed": 0,
+    "category_labels_changed": 0,
+    "timestamps_parsed": 125226,
+    "source_orders_with_microseconds": 3063,
+    "timestamp_rule": "UTC, fractions truncated to whole seconds (not rounded)",
+    "price_rule": "Decimal ROUND_HALF_UP to six decimals; exact sums use integer millionths",
+    "price_rows_with_numeric_change": 97687,
+    "completed_revenue_precision_delta": "0.0034096450845977",
+    "blank_unused_product_names_retained": 2,
+    "blank_unused_product_brands_retained": 24
+  },
+  "checks": {
+    "raw_sources_unchanged": true,
+    "post_cleaning_validation_passed": true,
+    "transaction_rows_match_source_items": true,
+    "unique_item_grain": true,
+    "all_orders_represented": true,
+    "all_product_keys_matched": true,
+    "no_missing_required_fields": true,
+    "timestamps_have_second_precision": true,
+    "order_month_matches_timestamp": true,
+    "csv_roundtrip_matches": true
+  },
+  "prepared_csv": "sales_transactions.csv",
+  "prepared_csv_sha256": "f13dd0b81e1ac852cef1defe51c263e8c301b3016f8734d6d3bf46c6163e47a7",
+  "row_count": 181759,
+  "expected_orders": 125226,
+  "timestamp_precision": "UTC, whole seconds; fractional seconds truncated, not rounded",
+  "prepared_date_min_utc": "2019-01-06T05:30:00+00:00",
+  "prepared_date_max_utc": "2024-01-17T19:46:14+00:00"
+}

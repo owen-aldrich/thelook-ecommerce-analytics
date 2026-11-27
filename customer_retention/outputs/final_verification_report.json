@@ -1,0 +1,547 @@
+{
+  "status": "passed",
+  "scope": "Folder reorganization, notebook path setup and documentation references only. No metric recalculation or notebook execution in this operation.",
+  "checks": {
+    "all_sources_and_csvs_and_charts_unchanged": true,
+    "all_six_notebook_calculations_unchanged": true,
+    "notebook_paths_resolve_in_four_launch_directories": true,
+    "documentation_links_resolve": true,
+    "both_analysis_report_dependency_chains_valid": true,
+    "analysis_outputs_separated": true
+  },
+  "notebooks": [
+    {
+      "file": "sales_performance/notebooks/01_data_validation.ipynb",
+      "sha256": "527323c082bc0093f0bd2bf4294be18ce27326e14b0543ee1d3c395204f0fc3c",
+      "calculation_code_unchanged": true,
+      "execution": "Prior successful execution retained; not rerun during folder reorganization."
+    },
+    {
+      "file": "sales_performance/notebooks/02_cleaning_transformation.ipynb",
+      "sha256": "203401470640e6a3b5aa7c2940ed36dc6f9bf1c0a0a4f86181601fe3c6511be6",
+      "calculation_code_unchanged": true,
+      "execution": "Prior successful execution retained; not rerun during folder reorganization."
+    },
+    {
+      "file": "sales_performance/notebooks/03_sales_performance_analysis.ipynb",
+      "sha256": "d0e7b2edcb375149896316608530f468edf5d6086f9d7f42d2d9dd6818523799",
+      "calculation_code_unchanged": true,
+      "execution": "Prior successful execution retained; not rerun during folder reorganization."
+    },
+    {
+      "file": "customer_retention/notebooks/01_data_understanding_validation.ipynb",
+      "sha256": "2ec1c3d9aadb7e570d29388a693e1ad84173f593d1df0109e1f08ead49a40361",
+      "calculation_code_unchanged": true,
+      "execution": "Prior successful execution retained; not rerun during folder reorganization."
+    },
+    {
+      "file": "customer_retention/notebooks/02_cleaning_transformation.ipynb",
+      "sha256": "3489c31420eee1590229a6e1f7393492fa228f7caf7830aa762ba3ad7d6924a4",
+      "calculation_code_unchanged": true,
+      "execution": "Prior successful execution retained; not rerun during folder reorganization."
+    },
+    {
+      "file": "customer_retention/notebooks/03_customer_retention_analysis.ipynb",
+      "sha256": "f6b45fc56875776bb95d796c613f4f5b142fe16d8ea169a0a3f7f619a5218bcc",
+      "calculation_code_unchanged": true,
+      "execution": "Prior successful execution retained; not rerun during folder reorganization."
+    }
+  ],
+  "path_checks": [
+    {
+      "notebook": "sales_performance/notebooks/01_data_validation.ipynb",
+      "launch_directory": ".",
+      "passed": true
+    },
+    {
+      "notebook": "sales_performance/notebooks/01_data_validation.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis",
+      "passed": true
+    },
+    {
+      "notebook": "sales_performance/notebooks/01_data_validation.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis/sales_performance",
+      "passed": true
+    },
+    {
+      "notebook": "sales_performance/notebooks/01_data_validation.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis/sales_performance/notebooks",
+      "passed": true
+    },
+    {
+      "notebook": "sales_performance/notebooks/02_cleaning_transformation.ipynb",
+      "launch_directory": ".",
+      "passed": true
+    },
+    {
+      "notebook": "sales_performance/notebooks/02_cleaning_transformation.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis",
+      "passed": true
+    },
+    {
+      "notebook": "sales_performance/notebooks/02_cleaning_transformation.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis/sales_performance",
+      "passed": true
+    },
+    {
+      "notebook": "sales_performance/notebooks/02_cleaning_transformation.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis/sales_performance/notebooks",
+      "passed": true
+    },
+    {
+      "notebook": "sales_performance/notebooks/03_sales_performance_analysis.ipynb",
+      "launch_directory": ".",
+      "passed": true
+    },
+    {
+      "notebook": "sales_performance/notebooks/03_sales_performance_analysis.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis",
+      "passed": true
+    },
+    {
+      "notebook": "sales_performance/notebooks/03_sales_performance_analysis.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis/sales_performance",
+      "passed": true
+    },
+    {
+      "notebook": "sales_performance/notebooks/03_sales_performance_analysis.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis/sales_performance/notebooks",
+      "passed": true
+    },
+    {
+      "notebook": "customer_retention/notebooks/01_data_understanding_validation.ipynb",
+      "launch_directory": ".",
+      "passed": true
+    },
+    {
+      "notebook": "customer_retention/notebooks/01_data_understanding_validation.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis",
+      "passed": true
+    },
+    {
+      "notebook": "customer_retention/notebooks/01_data_understanding_validation.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis/customer_retention",
+      "passed": true
+    },
+    {
+      "notebook": "customer_retention/notebooks/01_data_understanding_validation.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis/customer_retention/notebooks",
+      "passed": true
+    },
+    {
+      "notebook": "customer_retention/notebooks/02_cleaning_transformation.ipynb",
+      "launch_directory": ".",
+      "passed": true
+    },
+    {
+      "notebook": "customer_retention/notebooks/02_cleaning_transformation.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis",
+      "passed": true
+    },
+    {
+      "notebook": "customer_retention/notebooks/02_cleaning_transformation.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis/customer_retention",
+      "passed": true
+    },
+    {
+      "notebook": "customer_retention/notebooks/02_cleaning_transformation.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis/customer_retention/notebooks",
+      "passed": true
+    },
+    {
+      "notebook": "customer_retention/notebooks/03_customer_retention_analysis.ipynb",
+      "launch_directory": ".",
+      "passed": true
+    },
+    {
+      "notebook": "customer_retention/notebooks/03_customer_retention_analysis.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis",
+      "passed": true
+    },
+    {
+      "notebook": "customer_retention/notebooks/03_customer_retention_analysis.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis/customer_retention",
+      "passed": true
+    },
+    {
+      "notebook": "customer_retention/notebooks/03_customer_retention_analysis.ipynb",
+      "launch_directory": "thelook-ecommerce-analysis/customer_retention/notebooks",
+      "passed": true
+    }
+  ],
+  "documents_checked": [
+    "README.md",
+    "customer_retention/README.md",
+    "customer_retention/docs/customer_retention_methodology.md",
+    "customer_retention/docs/customer_retention_power_bi_guide.md",
+    "sales_performance/README.md",
+    "sales_performance/docs/data_dictionary.md",
+    "sales_performance/docs/power_bi_guide.md"
+  ],
+  "preservation": [
+    {
+      "previous_path": "dataset/distribution_centers.csv",
+      "current_path": "dataset/distribution_centers.csv",
+      "before_sha256": "1e3eeb56d5ea9ca1f350899b58017f34e5f63152198d5669d57aa478dcf30ca7",
+      "after_sha256": "1e3eeb56d5ea9ca1f350899b58017f34e5f63152198d5669d57aa478dcf30ca7",
+      "unchanged": true
+    },
+    {
+      "previous_path": "dataset/events.csv",
+      "current_path": "dataset/events.csv",
+      "before_sha256": "8ac24f7be54edeefe0f212dab1d33c1e94ee6b0a315e310e2973aa8e4e837547",
+      "after_sha256": "8ac24f7be54edeefe0f212dab1d33c1e94ee6b0a315e310e2973aa8e4e837547",
+      "unchanged": true
+    },
+    {
+      "previous_path": "dataset/inventory_items.csv",
+      "current_path": "dataset/inventory_items.csv",
+      "before_sha256": "4a6b48f147e069714096bb8fe14b5b233270c42f9da4b466e57e26aa195cef9b",
+      "after_sha256": "4a6b48f147e069714096bb8fe14b5b233270c42f9da4b466e57e26aa195cef9b",
+      "unchanged": true
+    },
+    {
+      "previous_path": "dataset/orders.csv",
+      "current_path": "dataset/orders.csv",
+      "before_sha256": "6b710889a08cfad310e7b5939618715fb238280659c4e210fc23d925ca86175b",
+      "after_sha256": "6b710889a08cfad310e7b5939618715fb238280659c4e210fc23d925ca86175b",
+      "unchanged": true
+    },
+    {
+      "previous_path": "dataset/order_items.csv",
+      "current_path": "dataset/order_items.csv",
+      "before_sha256": "fe86c46cb0b947cbcedc8abc066c4458b0b577de8d72e116d965476d3b143355",
+      "after_sha256": "fe86c46cb0b947cbcedc8abc066c4458b0b577de8d72e116d965476d3b143355",
+      "unchanged": true
+    },
+    {
+      "previous_path": "dataset/products.csv",
+      "current_path": "dataset/products.csv",
+      "before_sha256": "66b85a3483bc2c90e1a0229817a700164a83b80b9525c76b330fadfcb1c800e6",
+      "after_sha256": "66b85a3483bc2c90e1a0229817a700164a83b80b9525c76b330fadfcb1c800e6",
+      "unchanged": true
+    },
+    {
+      "previous_path": "dataset/users.csv",
+      "current_path": "dataset/users.csv",
+      "before_sha256": "7f03c981482f8ebabc88a47f9151d4591d0068325e5207d35e37aebb1d4e471f",
+      "after_sha256": "7f03c981482f8ebabc88a47f9151d4591d0068325e5207d35e37aebb1d4e471f",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/images/01_monthly_sales.png",
+      "current_path": "thelook-ecommerce-analysis/sales_performance/images/01_monthly_sales.png",
+      "before_sha256": "bdad05a42ecb2197426a734706866bfd702ca16c018eaadfb033f39104836965",
+      "after_sha256": "bdad05a42ecb2197426a734706866bfd702ca16c018eaadfb033f39104836965",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/images/02_category_performance.png",
+      "current_path": "thelook-ecommerce-analysis/sales_performance/images/02_category_performance.png",
+      "before_sha256": "f970a542491448d500e3778defd468226e7158253e0a7249a54be9cce78c6a59",
+      "after_sha256": "f970a542491448d500e3778defd468226e7158253e0a7249a54be9cce78c6a59",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/images/03_order_status.png",
+      "current_path": "thelook-ecommerce-analysis/sales_performance/images/03_order_status.png",
+      "before_sha256": "da362a330e02907ba691e7d1948de726124b48f071ee4242eb0808f250ba194b",
+      "after_sha256": "da362a330e02907ba691e7d1948de726124b48f071ee4242eb0808f250ba194b",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/images/04_monthly_aov.png",
+      "current_path": "thelook-ecommerce-analysis/sales_performance/images/04_monthly_aov.png",
+      "before_sha256": "17573dbec1396c6c9b14b9b7bcd980c25d70817954ddae175e16532aa8eb9fa5",
+      "after_sha256": "17573dbec1396c6c9b14b9b7bcd980c25d70817954ddae175e16532aa8eb9fa5",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/images/05_mom_revenue_growth.png",
+      "current_path": "thelook-ecommerce-analysis/sales_performance/images/05_mom_revenue_growth.png",
+      "before_sha256": "42e7341fe6584fa012dccbe41b19e7aa046853cbd8b310d3d9a199a2a11c2e4d",
+      "after_sha256": "42e7341fe6584fa012dccbe41b19e7aa046853cbd8b310d3d9a199a2a11c2e4d",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/images/customer_retention/01_repeat_purchase.png",
+      "current_path": "thelook-ecommerce-analysis/customer_retention/images/01_repeat_purchase.png",
+      "before_sha256": "22fe9460408133cd6b0c84d3b845955ab77b56229594074310058f9e0c104642",
+      "after_sha256": "22fe9460408133cd6b0c84d3b845955ab77b56229594074310058f9e0c104642",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/images/customer_retention/02_cohort_heatmap.png",
+      "current_path": "thelook-ecommerce-analysis/customer_retention/images/02_cohort_heatmap.png",
+      "before_sha256": "a98b0ed08375d12d49f72690d949ce23659764bff526e641385ae23ec5beb109",
+      "after_sha256": "a98b0ed08375d12d49f72690d949ce23659764bff526e641385ae23ec5beb109",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/images/customer_retention/03_cohort_curve.png",
+      "current_path": "thelook-ecommerce-analysis/customer_retention/images/03_cohort_curve.png",
+      "before_sha256": "8b7415eb665d4b467064ad7c163763336a07b019f363e138bdf570bc238ee687",
+      "after_sha256": "8b7415eb665d4b467064ad7c163763336a07b019f363e138bdf570bc238ee687",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/images/customer_retention/04_purchase_interval.png",
+      "current_path": "thelook-ecommerce-analysis/customer_retention/images/04_purchase_interval.png",
+      "before_sha256": "7053bb54f35e3d0e3564763aeae67e8e5fc760a114c686fbbc448416d1f5778f",
+      "after_sha256": "7053bb54f35e3d0e3564763aeae67e8e5fc760a114c686fbbc448416d1f5778f",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/images/customer_retention/05_factor_delivery_band.png",
+      "current_path": "thelook-ecommerce-analysis/customer_retention/images/05_factor_delivery_band.png",
+      "before_sha256": "f461d4fbef4e653d9a416a559fba3431eb7933a3ff1a98914aed13a9d192c103",
+      "after_sha256": "f461d4fbef4e653d9a416a559fba3431eb7933a3ff1a98914aed13a9d192c103",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/images/customer_retention/05_factor_first_purchase_category.png",
+      "current_path": "thelook-ecommerce-analysis/customer_retention/images/05_factor_first_purchase_category.png",
+      "before_sha256": "a041c0bf7a99439b2819e229661c4a792f64f244042e4e80bdf8c0fd0219e440",
+      "after_sha256": "a041c0bf7a99439b2819e229661c4a792f64f244042e4e80bdf8c0fd0219e440",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/images/customer_retention/05_factor_first_value_band.png",
+      "current_path": "thelook-ecommerce-analysis/customer_retention/images/05_factor_first_value_band.png",
+      "before_sha256": "a828e82d1b8410f0a2c73988d7072929df79a17406b2eba9c7c337a9ab5145ab",
+      "after_sha256": "a828e82d1b8410f0a2c73988d7072929df79a17406b2eba9c7c337a9ab5145ab",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/images/customer_retention/05_factor_traffic_source.png",
+      "current_path": "thelook-ecommerce-analysis/customer_retention/images/05_factor_traffic_source.png",
+      "before_sha256": "1acda1327fd828c197597026c085355de4a08e32d1f73d6437af4e991e2630ae",
+      "after_sha256": "1acda1327fd828c197597026c085355de4a08e32d1f73d6437af4e991e2630ae",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/outputs/category_performance.csv",
+      "current_path": "thelook-ecommerce-analysis/sales_performance/outputs/category_performance.csv",
+      "before_sha256": "b79eceece6ab28795e220dc17bc588900d48a23507512caa3ab5ffd02e048be6",
+      "after_sha256": "b79eceece6ab28795e220dc17bc588900d48a23507512caa3ab5ffd02e048be6",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/outputs/monthly_sales.csv",
+      "current_path": "thelook-ecommerce-analysis/sales_performance/outputs/monthly_sales.csv",
+      "before_sha256": "7c24d52c3a88a683c226d21afe7798ee9724dff742dea5f7bbc5a0d65fb8d9d7",
+      "after_sha256": "7c24d52c3a88a683c226d21afe7798ee9724dff742dea5f7bbc5a0d65fb8d9d7",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/outputs/order_status.csv",
+      "current_path": "thelook-ecommerce-analysis/sales_performance/outputs/order_status.csv",
+      "before_sha256": "3637849fe1ccb076e213a941f745036d9d61b10bee7197eda080729a21d2c73d",
+      "after_sha256": "3637849fe1ccb076e213a941f745036d9d61b10bee7197eda080729a21d2c73d",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/outputs/sales_transactions.csv",
+      "current_path": "thelook-ecommerce-analysis/sales_performance/outputs/sales_transactions.csv",
+      "before_sha256": "f13dd0b81e1ac852cef1defe51c263e8c301b3016f8734d6d3bf46c6163e47a7",
+      "after_sha256": "f13dd0b81e1ac852cef1defe51c263e8c301b3016f8734d6d3bf46c6163e47a7",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/outputs/customer_retention/cohort_retention.csv",
+      "current_path": "thelook-ecommerce-analysis/customer_retention/outputs/cohort_retention.csv",
+      "before_sha256": "f4c8e6ec021dcf00e9e953eb5eff07e334fc7aa8fed44972aff81f9fae03fbd1",
+      "after_sha256": "f4c8e6ec021dcf00e9e953eb5eff07e334fc7aa8fed44972aff81f9fae03fbd1",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/outputs/customer_retention/completed_orders.csv",
+      "current_path": "thelook-ecommerce-analysis/customer_retention/outputs/completed_orders.csv",
+      "before_sha256": "79f77ded2b8b8fed254e29ec52511b7747514f83b8e05056bd4a6920bf28fdb6",
+      "after_sha256": "79f77ded2b8b8fed254e29ec52511b7747514f83b8e05056bd4a6920bf28fdb6",
+      "unchanged": true
+    },
+    {
+      "previous_path": "thelook-ecommerce-analysis/outputs/customer_retention/customer_summary.csv",
+      "current_path": "thelook-ecommerce-analysis/customer_retention/outputs/customer_summary.csv",
+      "before_sha256": "f02a09da4191abeb3a34f5f465a743c9306ad8ff7466636d4dcebf713bd9ac61",
+      "after_sha256": "f02a09da4191abeb3a34f5f465a743c9306ad8ff7466636d4dcebf713bd9ac61",
+      "unchanged": true
+    }
+  ],
+  "empty_old_directories_locked_by_application": [
+    "notebooks"
+  ],
+  "verification_before_reorganization": {
+    "status": "passed",
+    "method": "Independent standard-library CSV calculations, notebook execution audit, and SHA-256 preservation audit",
+    "checks": {
+      "independent_total_purchasing_customers": true,
+      "independent_repeat_count": true,
+      "independent_complete_order_count": true,
+      "independent_mean_interval": true,
+      "independent_median_interval": true,
+      "independent_eligible90": true,
+      "independent_repeat90": true,
+      "independent_all_cohort_cells": true,
+      "independent_all_order_values": true,
+      "independent_all_first_order_features": true,
+      "sales_completed_order_count_matches": true,
+      "sales_revenue_matches_to_microunit": true,
+      "all_raw_and_sales_files_preserved": true,
+      "all_transformation_checks_passed": true,
+      "all_analysis_checks_passed": true,
+      "all_three_retention_notebooks_executed_without_errors": true
+    },
+    "notebooks": [
+      {
+        "file": "notebooks\\04_retention_data_understanding_validation.ipynb",
+        "code_cells_executed": 5,
+        "status": "passed",
+        "sha256": "5de7babed5f5a7e033fec7a5cdafb6e15b15273d00f848c953f39360d25a0e57"
+      },
+      {
+        "file": "notebooks\\05_retention_cleaning_transformation.ipynb",
+        "code_cells_executed": 9,
+        "status": "passed",
+        "sha256": "43d4d09bb676de8fc7d95995a947681c29254204ff47bcf0810f1a73f0e559e3"
+      },
+      {
+        "file": "notebooks\\06_customer_retention_analysis.ipynb",
+        "code_cells_executed": 9,
+        "status": "passed",
+        "sha256": "24cca13b954fd55aede6f520af6de32dda1eef8271c13d22b63c848e3867efeb"
+      }
+    ],
+    "preservation": {
+      "dataset\\distribution_centers.csv": {
+        "unchanged": true,
+        "before_sha256": "1e3eeb56d5ea9ca1f350899b58017f34e5f63152198d5669d57aa478dcf30ca7",
+        "after_sha256": "1e3eeb56d5ea9ca1f350899b58017f34e5f63152198d5669d57aa478dcf30ca7"
+      },
+      "dataset\\events.csv": {
+        "unchanged": true,
+        "before_sha256": "8ac24f7be54edeefe0f212dab1d33c1e94ee6b0a315e310e2973aa8e4e837547",
+        "after_sha256": "8ac24f7be54edeefe0f212dab1d33c1e94ee6b0a315e310e2973aa8e4e837547"
+      },
+      "dataset\\inventory_items.csv": {
+        "unchanged": true,
+        "before_sha256": "4a6b48f147e069714096bb8fe14b5b233270c42f9da4b466e57e26aa195cef9b",
+        "after_sha256": "4a6b48f147e069714096bb8fe14b5b233270c42f9da4b466e57e26aa195cef9b"
+      },
+      "dataset\\orders.csv": {
+        "unchanged": true,
+        "before_sha256": "6b710889a08cfad310e7b5939618715fb238280659c4e210fc23d925ca86175b",
+        "after_sha256": "6b710889a08cfad310e7b5939618715fb238280659c4e210fc23d925ca86175b"
+      },
+      "dataset\\order_items.csv": {
+        "unchanged": true,
+        "before_sha256": "fe86c46cb0b947cbcedc8abc066c4458b0b577de8d72e116d965476d3b143355",
+        "after_sha256": "fe86c46cb0b947cbcedc8abc066c4458b0b577de8d72e116d965476d3b143355"
+      },
+      "dataset\\products.csv": {
+        "unchanged": true,
+        "before_sha256": "66b85a3483bc2c90e1a0229817a700164a83b80b9525c76b330fadfcb1c800e6",
+        "after_sha256": "66b85a3483bc2c90e1a0229817a700164a83b80b9525c76b330fadfcb1c800e6"
+      },
+      "dataset\\users.csv": {
+        "unchanged": true,
+        "before_sha256": "7f03c981482f8ebabc88a47f9151d4591d0068325e5207d35e37aebb1d4e471f",
+        "after_sha256": "7f03c981482f8ebabc88a47f9151d4591d0068325e5207d35e37aebb1d4e471f"
+      },
+      "thelook-ecommerce-analysis\\notebooks\\01_data_validation.ipynb": {
+        "unchanged": true,
+        "before_sha256": "cde00dbbaf5dfdfd89a1160788b14f918ac309112acac142ca86564bd2ee5b22",
+        "after_sha256": "cde00dbbaf5dfdfd89a1160788b14f918ac309112acac142ca86564bd2ee5b22"
+      },
+      "thelook-ecommerce-analysis\\notebooks\\02_cleaning_transformation.ipynb": {
+        "unchanged": true,
+        "before_sha256": "9c8bdab38325fa51fbef6eb0f6c0da16eaa0f2cd13791e70e1062c8ee0479a1b",
+        "after_sha256": "9c8bdab38325fa51fbef6eb0f6c0da16eaa0f2cd13791e70e1062c8ee0479a1b"
+      },
+      "thelook-ecommerce-analysis\\notebooks\\03_sales_performance_analysis.ipynb": {
+        "unchanged": true,
+        "before_sha256": "27245144b08a7a95377da16eba55324ec38b0a1e89266cafddc555c416df03c0",
+        "after_sha256": "27245144b08a7a95377da16eba55324ec38b0a1e89266cafddc555c416df03c0"
+      },
+      "thelook-ecommerce-analysis\\outputs\\analysis_report.json": {
+        "unchanged": true,
+        "before_sha256": "cf84e0b402c0ec321e13815547d2c5dacfa2e316dfcb980484914626fbdbe83a",
+        "after_sha256": "cf84e0b402c0ec321e13815547d2c5dacfa2e316dfcb980484914626fbdbe83a"
+      },
+      "thelook-ecommerce-analysis\\outputs\\category_performance.csv": {
+        "unchanged": true,
+        "before_sha256": "b79eceece6ab28795e220dc17bc588900d48a23507512caa3ab5ffd02e048be6",
+        "after_sha256": "b79eceece6ab28795e220dc17bc588900d48a23507512caa3ab5ffd02e048be6"
+      },
+      "thelook-ecommerce-analysis\\outputs\\monthly_sales.csv": {
+        "unchanged": true,
+        "before_sha256": "7c24d52c3a88a683c226d21afe7798ee9724dff742dea5f7bbc5a0d65fb8d9d7",
+        "after_sha256": "7c24d52c3a88a683c226d21afe7798ee9724dff742dea5f7bbc5a0d65fb8d9d7"
+      },
+      "thelook-ecommerce-analysis\\outputs\\order_status.csv": {
+        "unchanged": true,
+        "before_sha256": "3637849fe1ccb076e213a941f745036d9d61b10bee7197eda080729a21d2c73d",
+        "after_sha256": "3637849fe1ccb076e213a941f745036d9d61b10bee7197eda080729a21d2c73d"
+      },
+      "thelook-ecommerce-analysis\\outputs\\sales_transactions.csv": {
+        "unchanged": true,
+        "before_sha256": "f13dd0b81e1ac852cef1defe51c263e8c301b3016f8734d6d3bf46c6163e47a7",
+        "after_sha256": "f13dd0b81e1ac852cef1defe51c263e8c301b3016f8734d6d3bf46c6163e47a7"
+      },
+      "thelook-ecommerce-analysis\\outputs\\transformation_report.json": {
+        "unchanged": true,
+        "before_sha256": "230d01bbdc207c2bd598722721ce77396d3fa28a3bd79eaf95948ba7aaa15b29",
+        "after_sha256": "230d01bbdc207c2bd598722721ce77396d3fa28a3bd79eaf95948ba7aaa15b29"
+      },
+      "thelook-ecommerce-analysis\\outputs\\validation_report.json": {
+        "unchanged": true,
+        "before_sha256": "6ad9fbdfac19cb7110d83a3fbfe4977f8c04033a9efe28fa58e9c1f39e86dded",
+        "after_sha256": "6ad9fbdfac19cb7110d83a3fbfe4977f8c04033a9efe28fa58e9c1f39e86dded"
+      },
+      "thelook-ecommerce-analysis\\images\\.gitkeep": {
+        "unchanged": true,
+        "before_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "after_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      },
+      "thelook-ecommerce-analysis\\images\\01_monthly_sales.png": {
+        "unchanged": true,
+        "before_sha256": "bdad05a42ecb2197426a734706866bfd702ca16c018eaadfb033f39104836965",
+        "after_sha256": "bdad05a42ecb2197426a734706866bfd702ca16c018eaadfb033f39104836965"
+      },
+      "thelook-ecommerce-analysis\\images\\02_category_performance.png": {
+        "unchanged": true,
+        "before_sha256": "f970a542491448d500e3778defd468226e7158253e0a7249a54be9cce78c6a59",
+        "after_sha256": "f970a542491448d500e3778defd468226e7158253e0a7249a54be9cce78c6a59"
+      },
+      "thelook-ecommerce-analysis\\images\\03_order_status.png": {
+        "unchanged": true,
+        "before_sha256": "da362a330e02907ba691e7d1948de726124b48f071ee4242eb0808f250ba194b",
+        "after_sha256": "da362a330e02907ba691e7d1948de726124b48f071ee4242eb0808f250ba194b"
+      },
+      "thelook-ecommerce-analysis\\images\\04_monthly_aov.png": {
+        "unchanged": true,
+        "before_sha256": "17573dbec1396c6c9b14b9b7bcd980c25d70817954ddae175e16532aa8eb9fa5",
+        "after_sha256": "17573dbec1396c6c9b14b9b7bcd980c25d70817954ddae175e16532aa8eb9fa5"
+      },
+      "thelook-ecommerce-analysis\\images\\05_mom_revenue_growth.png": {
+        "unchanged": true,
+        "before_sha256": "42e7341fe6584fa012dccbe41b19e7aa046853cbd8b310d3d9a199a2a11c2e4d",
+        "after_sha256": "42e7341fe6584fa012dccbe41b19e7aa046853cbd8b310d3d9a199a2a11c2e4d"
+      },
+      "thelook-ecommerce-analysis\\docs\\data_dictionary.md": {
+        "unchanged": true,
+        "before_sha256": "4e19f95ad9286a54ed9f0bf6dc68de01616bd996a62b4c82c5e7925cd4a1455f",
+        "after_sha256": "4e19f95ad9286a54ed9f0bf6dc68de01616bd996a62b4c82c5e7925cd4a1455f"
+      },
+      "thelook-ecommerce-analysis\\docs\\power_bi_guide.md": {
+        "unchanged": true,
+        "before_sha256": "d22be8417bdc61063b9b44747897179b9c9f45c82beb791c577bd745ad7135a3",
+        "after_sha256": "d22be8417bdc61063b9b44747897179b9c9f45c82beb791c577bd745ad7135a3"
+      }
+    },
+    "scope": "Only retention notebooks 04-06 executed. Existing Sales notebooks/outputs/docs/images were preserved byte-for-byte. README updated intentionally.",
+    "power_bi_status": "Data and guide prepared; dashboard/PBIX not built or executed in Power BI."
+  },
+  "power_bi_status": "Data and guides prepared in each analysis folder; no PBIX/dashboard built."
+}

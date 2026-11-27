@@ -1,0 +1,6 @@
+order_status,total_orders,order_share_pct
+Shipped,37577,30.007347
+Complete,31354,25.037931
+Processing,25156,20.088480
+Cancelled,18609,14.860333
+Returned,12530,10.005909

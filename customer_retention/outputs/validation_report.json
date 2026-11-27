@@ -1,0 +1,1524 @@
+{
+  "stage": "retention_validation",
+  "status": "passed",
+  "source_hashes": {
+    "distribution_centers": "1e3eeb56d5ea9ca1f350899b58017f34e5f63152198d5669d57aa478dcf30ca7",
+    "inventory_items": "4a6b48f147e069714096bb8fe14b5b233270c42f9da4b466e57e26aa195cef9b",
+    "order_items": "fe86c46cb0b947cbcedc8abc066c4458b0b577de8d72e116d965476d3b143355",
+    "orders": "6b710889a08cfad310e7b5939618715fb238280659c4e210fc23d925ca86175b",
+    "products": "66b85a3483bc2c90e1a0229817a700164a83b80b9525c76b330fadfcb1c800e6",
+    "users": "7f03c981482f8ebabc88a47f9151d4591d0068325e5207d35e37aebb1d4e471f",
+    "events": "8ac24f7be54edeefe0f212dab1d33c1e94ee6b0a315e310e2973aa8e4e837547"
+  },
+  "profiles": [
+    {
+      "table": "distribution_centers",
+      "rows": 10,
+      "columns": 4,
+      "missing": {
+        "id": 0,
+        "name": 0,
+        "latitude": 0,
+        "longitude": 0
+      },
+      "date_ranges": {}
+    },
+    {
+      "table": "inventory_items",
+      "rows": 490705,
+      "columns": 12,
+      "missing": {
+        "id": 0,
+        "product_id": 0,
+        "created_at": 0,
+        "sold_at": 308946,
+        "cost": 0,
+        "product_category": 0,
+        "product_name": 29,
+        "product_brand": 401,
+        "product_retail_price": 0,
+        "product_department": 0,
+        "product_sku": 0,
+        "product_distribution_center_id": 0
+      },
+      "date_ranges": {
+        "created_at": {
+          "min": "2018-11-08 04:14:18+00:00",
+          "max": "2024-01-21 03:29:15.939041+00:00"
+        },
+        "sold_at": {
+          "min": "2019-01-06 02:25:41+00:00",
+          "max": "2024-01-21 18:02:23.533893+00:00"
+        }
+      }
+    },
+    {
+      "table": "order_items",
+      "rows": 181759,
+      "columns": 11,
+      "missing": {
+        "id": 0,
+        "order_id": 0,
+        "user_id": 0,
+        "product_id": 0,
+        "inventory_item_id": 0,
+        "status": 0,
+        "created_at": 0,
+        "shipped_at": 63478,
+        "delivered_at": 117918,
+        "returned_at": 163527,
+        "sale_price": 0
+      },
+      "date_ranges": {
+        "created_at": {
+          "min": "2019-01-06 02:25:41+00:00",
+          "max": "2024-01-21 18:02:23.533893+00:00"
+        },
+        "shipped_at": {
+          "min": "2019-01-09 04:36:00+00:00",
+          "max": "2024-01-20 17:57:00+00:00"
+        },
+        "delivered_at": {
+          "min": "2019-01-18 04:47:00+00:00",
+          "max": "2024-01-24 22:14:42.220676+00:00"
+        },
+        "returned_at": {
+          "min": "2019-01-21 03:46:00+00:00",
+          "max": "2024-01-27 05:16:19.046968+00:00"
+        }
+      }
+    },
+    {
+      "table": "orders",
+      "rows": 125226,
+      "columns": 9,
+      "missing": {
+        "order_id": 0,
+        "user_id": 0,
+        "status": 0,
+        "gender": 0,
+        "created_at": 0,
+        "returned_at": 112696,
+        "shipped_at": 43765,
+        "delivered_at": 81342,
+        "num_of_item": 0
+      },
+      "date_ranges": {
+        "created_at": {
+          "min": "2019-01-06 05:30:00+00:00",
+          "max": "2024-01-17 19:46:14.316147+00:00"
+        },
+        "returned_at": {
+          "min": "2019-01-21 03:46:00+00:00",
+          "max": "2024-01-27 05:16:19.046968+00:00"
+        },
+        "shipped_at": {
+          "min": "2019-01-09 04:36:00+00:00",
+          "max": "2024-01-20 17:57:00+00:00"
+        },
+        "delivered_at": {
+          "min": "2019-01-18 04:47:00+00:00",
+          "max": "2024-01-24 22:14:42.220676+00:00"
+        }
+      }
+    },
+    {
+      "table": "products",
+      "rows": 29120,
+      "columns": 9,
+      "missing": {
+        "id": 0,
+        "cost": 0,
+        "category": 0,
+        "name": 2,
+        "brand": 24,
+        "retail_price": 0,
+        "department": 0,
+        "sku": 0,
+        "distribution_center_id": 0
+      },
+      "date_ranges": {}
+    },
+    {
+      "table": "users",
+      "rows": 100000,
+      "columns": 15,
+      "missing": {
+        "id": 0,
+        "first_name": 0,
+        "last_name": 0,
+        "email": 0,
+        "age": 0,
+        "gender": 0,
+        "state": 0,
+        "street_address": 0,
+        "postal_code": 0,
+        "city": 0,
+        "country": 0,
+        "latitude": 0,
+        "longitude": 0,
+        "traffic_source": 0,
+        "created_at": 0
+      },
+      "date_ranges": {
+        "created_at": {
+          "min": "2019-01-02 00:06:00+00:00",
+          "max": "2024-01-16 19:46:14.316147+00:00"
+        }
+      }
+    },
+    {
+      "table": "events",
+      "rows": 2431963,
+      "columns": 13,
+      "missing": {
+        "id": 0,
+        "user_id": 1125671,
+        "sequence_number": 0,
+        "session_id": 0,
+        "created_at": 0,
+        "ip_address": 0,
+        "city": 0,
+        "state": 0,
+        "postal_code": 0,
+        "browser": 0,
+        "traffic_source": 0,
+        "uri": 0,
+        "event_type": 0
+      },
+      "date_ranges": {
+        "created_at": {
+          "min": "2019-01-02 00:05:00+00:00",
+          "max": "2024-01-21 18:02:23.533893+00:00"
+        }
+      }
+    }
+  ],
+  "schema": [
+    {
+      "table": "distribution_centers",
+      "column": "id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "distribution_centers",
+      "column": "name",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "distribution_centers",
+      "column": "latitude",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "float64",
+      "missing": 0
+    },
+    {
+      "table": "distribution_centers",
+      "column": "longitude",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "float64",
+      "missing": 0
+    },
+    {
+      "table": "inventory_items",
+      "column": "id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "inventory_items",
+      "column": "product_id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "inventory_items",
+      "column": "created_at",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "inventory_items",
+      "column": "sold_at",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 308946
+    },
+    {
+      "table": "inventory_items",
+      "column": "cost",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "float64",
+      "missing": 0
+    },
+    {
+      "table": "inventory_items",
+      "column": "product_category",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "inventory_items",
+      "column": "product_name",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 29
+    },
+    {
+      "table": "inventory_items",
+      "column": "product_brand",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 401
+    },
+    {
+      "table": "inventory_items",
+      "column": "product_retail_price",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "float64",
+      "missing": 0
+    },
+    {
+      "table": "inventory_items",
+      "column": "product_department",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "inventory_items",
+      "column": "product_sku",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "inventory_items",
+      "column": "product_distribution_center_id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "order_items",
+      "column": "id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "order_items",
+      "column": "order_id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "order_items",
+      "column": "user_id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "order_items",
+      "column": "product_id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "order_items",
+      "column": "inventory_item_id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "order_items",
+      "column": "status",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "order_items",
+      "column": "created_at",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "order_items",
+      "column": "shipped_at",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 63478
+    },
+    {
+      "table": "order_items",
+      "column": "delivered_at",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 117918
+    },
+    {
+      "table": "order_items",
+      "column": "returned_at",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 163527
+    },
+    {
+      "table": "order_items",
+      "column": "sale_price",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "float64",
+      "missing": 0
+    },
+    {
+      "table": "orders",
+      "column": "order_id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "orders",
+      "column": "user_id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "orders",
+      "column": "status",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "orders",
+      "column": "gender",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "orders",
+      "column": "created_at",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "orders",
+      "column": "returned_at",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "float64",
+      "missing": 112696
+    },
+    {
+      "table": "orders",
+      "column": "shipped_at",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "float64",
+      "missing": 43765
+    },
+    {
+      "table": "orders",
+      "column": "delivered_at",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "float64",
+      "missing": 81342
+    },
+    {
+      "table": "orders",
+      "column": "num_of_item",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "products",
+      "column": "id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "products",
+      "column": "cost",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "float64",
+      "missing": 0
+    },
+    {
+      "table": "products",
+      "column": "category",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "products",
+      "column": "name",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 2
+    },
+    {
+      "table": "products",
+      "column": "brand",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 24
+    },
+    {
+      "table": "products",
+      "column": "retail_price",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "float64",
+      "missing": 0
+    },
+    {
+      "table": "products",
+      "column": "department",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "products",
+      "column": "sku",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "products",
+      "column": "distribution_center_id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "first_name",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "last_name",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "email",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "age",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "gender",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "state",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "street_address",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "postal_code",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "city",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "country",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "latitude",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "float64",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "longitude",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "float64",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "traffic_source",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "users",
+      "column": "created_at",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "events",
+      "column": "id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "events",
+      "column": "user_id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "float64",
+      "missing": 1125671
+    },
+    {
+      "table": "events",
+      "column": "sequence_number",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "int64",
+      "missing": 0
+    },
+    {
+      "table": "events",
+      "column": "session_id",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "events",
+      "column": "created_at",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "events",
+      "column": "ip_address",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "events",
+      "column": "city",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "events",
+      "column": "state",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "events",
+      "column": "postal_code",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "events",
+      "column": "browser",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "events",
+      "column": "traffic_source",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "events",
+      "column": "uri",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    },
+    {
+      "table": "events",
+      "column": "event_type",
+      "loaded_dtype": "object",
+      "sample_inferred_dtype": "object",
+      "missing": 0
+    }
+  ],
+  "checks": [
+    {
+      "check": "distribution_centers.duplicate_primary_key",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "distribution_centers.duplicate_full_rows",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "distribution_centers.id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "distribution_centers.name.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "distribution_centers.latitude.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "distribution_centers.longitude.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "distribution_centers.id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.duplicate_primary_key",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.duplicate_full_rows",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.product_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.created_at.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.product_distribution_center_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.product_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.product_distribution_center_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.created_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.created_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.sold_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.sold_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.duplicate_primary_key",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.duplicate_full_rows",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.order_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.user_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.product_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.inventory_item_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.status.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.created_at.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.sale_price.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.order_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.user_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.product_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.inventory_item_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.created_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.created_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.shipped_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.shipped_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.delivered_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.delivered_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.returned_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.returned_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.unknown_status",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.status_whitespace",
+      "count": 0,
+      "level": "review",
+      "reason": "Label dapat dinormalisasi pada salinan."
+    },
+    {
+      "check": "orders.duplicate_primary_key",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.duplicate_full_rows",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.order_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.user_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.status.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.gender.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.created_at.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.num_of_item.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.order_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.user_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.num_of_item.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.created_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.created_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.returned_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.returned_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.shipped_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.shipped_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.delivered_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.delivered_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.unknown_status",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.status_whitespace",
+      "count": 0,
+      "level": "review",
+      "reason": "Label dapat dinormalisasi pada salinan."
+    },
+    {
+      "check": "products.duplicate_primary_key",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.duplicate_full_rows",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.category.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.distribution_center_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.distribution_center_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.duplicate_primary_key",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.duplicate_full_rows",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.age.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.gender.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.country.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.traffic_source.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.created_at.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.created_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.created_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.user_id.unmatched_users",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.order_id.unmatched_orders",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.user_id.unmatched_users",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.product_id.unmatched_products",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.inventory_item_id.unmatched_inventory_items",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.product_id.unmatched_products",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.distribution_center_id.unmatched_distribution_centers",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.product_distribution_center_id.unmatched_distribution_centers",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "items_vs_orders.user_id.mismatch",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "items_vs_orders.status.mismatch",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.item_count_mismatch",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.without_items",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.customer_gender_mismatch",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.before_user_registration",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "items.inventory_product_mismatch",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "items.invalid_or_nonpositive_price",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.category_whitespace",
+      "count": 0,
+      "level": "review",
+      "reason": ""
+    },
+    {
+      "check": "users.invalid_age",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.shipped_at.missing_when_required",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.shipped_at.present_when_not_expected",
+      "count": 0,
+      "level": "warning",
+      "reason": "Profil status; bukan penghapusan otomatis."
+    },
+    {
+      "check": "orders.delivered_at.missing_when_required",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.delivered_at.present_when_not_expected",
+      "count": 0,
+      "level": "warning",
+      "reason": "Profil status; bukan penghapusan otomatis."
+    },
+    {
+      "check": "orders.returned_at.missing_when_required",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.returned_at.present_when_not_expected",
+      "count": 0,
+      "level": "warning",
+      "reason": "Profil status; bukan penghapusan otomatis."
+    },
+    {
+      "check": "orders.shipped_at_before_created_at",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.delivered_at_before_shipped_at",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.returned_at_before_delivered_at",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.shipped_at.missing_when_required",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.shipped_at.present_when_not_expected",
+      "count": 0,
+      "level": "warning",
+      "reason": "Profil status; bukan penghapusan otomatis."
+    },
+    {
+      "check": "order_items.delivered_at.missing_when_required",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.delivered_at.present_when_not_expected",
+      "count": 0,
+      "level": "warning",
+      "reason": "Profil status; bukan penghapusan otomatis."
+    },
+    {
+      "check": "order_items.returned_at.missing_when_required",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.returned_at.present_when_not_expected",
+      "count": 0,
+      "level": "warning",
+      "reason": "Profil status; bukan penghapusan otomatis."
+    },
+    {
+      "check": "order_items.shipped_at_before_created_at",
+      "count": 35872,
+      "level": "warning",
+      "reason": "Timestamp item tidak dipakai sebagai waktu pembelian."
+    },
+    {
+      "check": "order_items.delivered_at_before_shipped_at",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.returned_at_before_delivered_at",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "events.duplicate_primary_key",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "events.invalid_known_user_id",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "events.known_user_unmatched_users",
+      "count": 0,
+      "level": "blocking",
+      "reason": "ID .0 dibandingkan numerik, bukan string mentah."
+    },
+    {
+      "check": "events.invalid_created_at",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "events.non_utc_created_at",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "events.anonymous_user",
+      "count": 1125671,
+      "level": "warning",
+      "reason": "Aktivitas anonim; tidak diimputasi."
+    },
+    {
+      "check": "events.decimal_form_integer_user_id",
+      "count": 1306292,
+      "level": "warning",
+      "reason": "Format .0 valid setelah verifikasi integer; events tidak dipakai sebagai faktor."
+    }
+  ],
+  "status_profile": [
+    {
+      "status": "Cancelled",
+      "orders": 18609,
+      "shipped_at_missing": 18609,
+      "delivered_at_missing": 18609,
+      "returned_at_missing": 18609
+    },
+    {
+      "status": "Complete",
+      "orders": 31354,
+      "shipped_at_missing": 0,
+      "delivered_at_missing": 0,
+      "returned_at_missing": 31354
+    },
+    {
+      "status": "Processing",
+      "orders": 25156,
+      "shipped_at_missing": 25156,
+      "delivered_at_missing": 25156,
+      "returned_at_missing": 25156
+    },
+    {
+      "status": "Returned",
+      "orders": 12530,
+      "shipped_at_missing": 0,
+      "delivered_at_missing": 0,
+      "returned_at_missing": 0
+    },
+    {
+      "status": "Shipped",
+      "orders": 37577,
+      "shipped_at_missing": 0,
+      "delivered_at_missing": 37577,
+      "returned_at_missing": 37577
+    }
+  ],
+  "event_types": {
+    "product": 845607,
+    "cart": 595994,
+    "department": 595323,
+    "purchase": 181759,
+    "cancel": 125568,
+    "home": 87712
+  },
+  "rules": {
+    "purchase_status": "Complete",
+    "purchase_timestamp": "orders.created_at",
+    "customer_key": "orders.user_id"
+  }
+}

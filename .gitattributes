@@ -1,0 +1,4 @@
+# Preserve exact bytes because stage reports verify exported file checksums.
+*.csv -text
+*.json -text
+*.ipynb -text

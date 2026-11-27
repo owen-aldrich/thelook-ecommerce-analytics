@@ -1,0 +1,116 @@
+{
+  "stage": "validation",
+  "status": "passed",
+  "sources": {
+    "orders": {
+      "file": "orders.csv",
+      "rows": 125226,
+      "columns": [
+        "order_id",
+        "user_id",
+        "status",
+        "gender",
+        "created_at",
+        "returned_at",
+        "shipped_at",
+        "delivered_at",
+        "num_of_item"
+      ],
+      "sha256_before": "6b710889a08cfad310e7b5939618715fb238280659c4e210fc23d925ca86175b",
+      "sha256_after": "6b710889a08cfad310e7b5939618715fb238280659c4e210fc23d925ca86175b",
+      "unchanged": true
+    },
+    "order_items": {
+      "file": "order_items.csv",
+      "rows": 181759,
+      "columns": [
+        "id",
+        "order_id",
+        "user_id",
+        "product_id",
+        "inventory_item_id",
+        "status",
+        "created_at",
+        "shipped_at",
+        "delivered_at",
+        "returned_at",
+        "sale_price"
+      ],
+      "sha256_before": "fe86c46cb0b947cbcedc8abc066c4458b0b577de8d72e116d965476d3b143355",
+      "sha256_after": "fe86c46cb0b947cbcedc8abc066c4458b0b577de8d72e116d965476d3b143355",
+      "unchanged": true
+    },
+    "products": {
+      "file": "products.csv",
+      "rows": 29120,
+      "columns": [
+        "id",
+        "cost",
+        "category",
+        "name",
+        "brand",
+        "retail_price",
+        "department",
+        "sku",
+        "distribution_center_id"
+      ],
+      "sha256_before": "66b85a3483bc2c90e1a0229817a700164a83b80b9525c76b330fadfcb1c800e6",
+      "sha256_after": "66b85a3483bc2c90e1a0229817a700164a83b80b9525c76b330fadfcb1c800e6",
+      "unchanged": true
+    }
+  },
+  "input_validation": {
+    "orders.order_id.missing": 0,
+    "orders.created_at.missing": 0,
+    "orders.status.missing": 0,
+    "orders.num_of_item.missing": 0,
+    "orders.order_id.duplicate_rows": 0,
+    "order_items.id.missing": 0,
+    "order_items.order_id.missing": 0,
+    "order_items.product_id.missing": 0,
+    "order_items.sale_price.missing": 0,
+    "order_items.status.missing": 0,
+    "order_items.id.duplicate_rows": 0,
+    "products.id.missing": 0,
+    "products.category.missing": 0,
+    "products.id.duplicate_rows": 0,
+    "orders.order_id.integer_format_failures": 0,
+    "orders.num_of_item.integer_format_failures": 0,
+    "order_items.id.integer_format_failures": 0,
+    "order_items.order_id.integer_format_failures": 0,
+    "order_items.product_id.integer_format_failures": 0,
+    "products.id.integer_format_failures": 0,
+    "orders.unknown_status": 0,
+    "orders.status_whitespace": 0,
+    "order_items.unknown_status": 0,
+    "order_items.status_whitespace": 0,
+    "invalid_or_nonfinite_sale_prices": 0,
+    "zero_sale_prices": 0,
+    "negative_sale_prices": 0,
+    "timestamp_pattern_failures": 0,
+    "timestamp_calendar_parse_failures": 0,
+    "items_without_orders": 0,
+    "orders_without_items": 0,
+    "items_without_products": 0,
+    "order_item_count_mismatches": 0,
+    "order_item_status_mismatches": 0,
+    "product_category_whitespace": 0,
+    "product_category_case_collisions": 0
+  },
+  "findings": {},
+  "skipped_checks": {},
+  "raw_timestamp_min_utc": "2019-01-06T05:30:00+00:00",
+  "raw_timestamp_max_utc": "2024-01-17T19:46:14.316147+00:00",
+  "observed_statuses": {
+    "Shipped": 37577,
+    "Complete": 31354,
+    "Processing": 25156,
+    "Cancelled": 18609,
+    "Returned": 12530
+  },
+  "unused_metadata": {
+    "blank_product_names_retained": 2,
+    "blank_product_brands_retained": 24
+  },
+  "raw_sources_unchanged": true
+}

@@ -1,0 +1,814 @@
+{
+  "stage": "retention_transformation",
+  "status": "passed",
+  "validation_sha256": "072f07f2acf46086e4800e2179838da69d733e24c35e81f3853ece3a9fb29d45",
+  "source_hashes": {
+    "distribution_centers": "1e3eeb56d5ea9ca1f350899b58017f34e5f63152198d5669d57aa478dcf30ca7",
+    "inventory_items": "4a6b48f147e069714096bb8fe14b5b233270c42f9da4b466e57e26aa195cef9b",
+    "order_items": "fe86c46cb0b947cbcedc8abc066c4458b0b577de8d72e116d965476d3b143355",
+    "orders": "6b710889a08cfad310e7b5939618715fb238280659c4e210fc23d925ca86175b",
+    "products": "66b85a3483bc2c90e1a0229817a700164a83b80b9525c76b330fadfcb1c800e6",
+    "users": "7f03c981482f8ebabc88a47f9151d4591d0068325e5207d35e37aebb1d4e471f",
+    "events": "8ac24f7be54edeefe0f212dab1d33c1e94ee6b0a315e310e2973aa8e4e837547"
+  },
+  "cleaning_log": [
+    {
+      "table": "orders",
+      "column": "status",
+      "method": "strip edge whitespace if found",
+      "changed": 0,
+      "reason": "Spasi label tidak mengubah arti status/kategori."
+    },
+    {
+      "table": "order_items",
+      "column": "status",
+      "method": "strip edge whitespace if found",
+      "changed": 0,
+      "reason": "Spasi label tidak mengubah arti status/kategori."
+    },
+    {
+      "table": "products",
+      "column": "category",
+      "method": "strip edge whitespace if found",
+      "changed": 0,
+      "reason": "Spasi label tidak mengubah arti status/kategori."
+    }
+  ],
+  "post_cleaning_checks": [
+    {
+      "check": "distribution_centers.duplicate_primary_key",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "distribution_centers.duplicate_full_rows",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "distribution_centers.id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "distribution_centers.name.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "distribution_centers.latitude.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "distribution_centers.longitude.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "distribution_centers.id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.duplicate_primary_key",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.duplicate_full_rows",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.product_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.created_at.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.product_distribution_center_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.product_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.product_distribution_center_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.created_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.created_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.sold_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.sold_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.duplicate_primary_key",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.duplicate_full_rows",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.order_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.user_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.product_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.inventory_item_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.status.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.created_at.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.sale_price.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.order_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.user_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.product_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.inventory_item_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.created_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.created_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.shipped_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.shipped_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.delivered_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.delivered_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.returned_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.returned_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.unknown_status",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.status_whitespace",
+      "count": 0,
+      "level": "review",
+      "reason": "Label dapat dinormalisasi pada salinan."
+    },
+    {
+      "check": "orders.duplicate_primary_key",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.duplicate_full_rows",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.order_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.user_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.status.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.gender.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.created_at.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.num_of_item.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.order_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.user_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.num_of_item.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.created_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.created_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.returned_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.returned_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.shipped_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.shipped_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.delivered_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.delivered_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.unknown_status",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.status_whitespace",
+      "count": 0,
+      "level": "review",
+      "reason": "Label dapat dinormalisasi pada salinan."
+    },
+    {
+      "check": "products.duplicate_primary_key",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.duplicate_full_rows",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.category.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.distribution_center_id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.distribution_center_id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.duplicate_primary_key",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.duplicate_full_rows",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.id.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.age.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.gender.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.country.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.traffic_source.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.created_at.missing",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.id.invalid_positive_integer",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.created_at.invalid_timestamp",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "users.created_at.non_utc_source",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.user_id.unmatched_users",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.order_id.unmatched_orders",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.user_id.unmatched_users",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.product_id.unmatched_products",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.inventory_item_id.unmatched_inventory_items",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.product_id.unmatched_products",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.distribution_center_id.unmatched_distribution_centers",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "inventory_items.product_distribution_center_id.unmatched_distribution_centers",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "items_vs_orders.user_id.mismatch",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "items_vs_orders.status.mismatch",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.item_count_mismatch",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.without_items",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.customer_gender_mismatch",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.before_user_registration",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "items.inventory_product_mismatch",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "items.invalid_or_nonpositive_price",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "products.category_whitespace",
+      "count": 0,
+      "level": "review",
+      "reason": ""
+    },
+    {
+      "check": "users.invalid_age",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.shipped_at.missing_when_required",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.shipped_at.present_when_not_expected",
+      "count": 0,
+      "level": "warning",
+      "reason": "Profil status; bukan penghapusan otomatis."
+    },
+    {
+      "check": "orders.delivered_at.missing_when_required",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.delivered_at.present_when_not_expected",
+      "count": 0,
+      "level": "warning",
+      "reason": "Profil status; bukan penghapusan otomatis."
+    },
+    {
+      "check": "orders.returned_at.missing_when_required",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.returned_at.present_when_not_expected",
+      "count": 0,
+      "level": "warning",
+      "reason": "Profil status; bukan penghapusan otomatis."
+    },
+    {
+      "check": "orders.shipped_at_before_created_at",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.delivered_at_before_shipped_at",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "orders.returned_at_before_delivered_at",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.shipped_at.missing_when_required",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.shipped_at.present_when_not_expected",
+      "count": 0,
+      "level": "warning",
+      "reason": "Profil status; bukan penghapusan otomatis."
+    },
+    {
+      "check": "order_items.delivered_at.missing_when_required",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.delivered_at.present_when_not_expected",
+      "count": 0,
+      "level": "warning",
+      "reason": "Profil status; bukan penghapusan otomatis."
+    },
+    {
+      "check": "order_items.returned_at.missing_when_required",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.returned_at.present_when_not_expected",
+      "count": 0,
+      "level": "warning",
+      "reason": "Profil status; bukan penghapusan otomatis."
+    },
+    {
+      "check": "order_items.shipped_at_before_created_at",
+      "count": 35872,
+      "level": "warning",
+      "reason": "Timestamp item tidak dipakai sebagai waktu pembelian."
+    },
+    {
+      "check": "order_items.delivered_at_before_shipped_at",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    },
+    {
+      "check": "order_items.returned_at_before_delivered_at",
+      "count": 0,
+      "level": "blocking",
+      "reason": ""
+    }
+  ],
+  "checks": {
+    "unique_orders": true,
+    "unique_customers": true,
+    "all_complete_orders_preserved": true,
+    "all_purchasers_preserved": true,
+    "counts_match": true,
+    "repeat_definition": true,
+    "repeat_not_exceed_total": true,
+    "nonnegative_interval": true,
+    "nonnegative_delivery": true,
+    "money_reconciles": true,
+    "source_unchanged": true
+  },
+  "csv_hashes": {
+    "completed_orders.csv": "79f77ded2b8b8fed254e29ec52511b7747514f83b8e05056bd4a6920bf28fdb6",
+    "customer_summary.csv": "f02a09da4191abeb3a34f5f465a743c9306ad8ff7466636d4dcebf713bd9ac61"
+  },
+  "observed_start": "2019-01-06 05:30:00+00:00",
+  "observed_end": "2024-01-17 19:46:14.316147+00:00",
+  "full_month_cutoff": "2023-12-31 23:59:59.999999+00:00",
+  "rows": {
+    "customers": 27703,
+    "completed_orders": 31354
+  },
+  "money": {
+    "precision_decimals": 6,
+    "changed_item_values": 97687,
+    "all_items_delta_source_units": "0.0133498100854906"
+  },
+  "first_value_quartile_edges": [
+    null,
+    29.879999,
+    55.0,
+    109.984999,
+    null
+  ],
+  "status_sensitivity": [
+    {
+      "definition": "Complete",
+      "customers": 27703,
+      "repeat_customers": 3309,
+      "rpr_pct": 11.944554741363751
+    },
+    {
+      "definition": "Complete + Shipped (sensitivity only)",
+      "customers": 52911,
+      "repeat_customers": 12760,
+      "rpr_pct": 24.115968324166996
+    }
+  ],
+  "observations": {
+    "same_time_second_orders": 91,
+    "repeat_before_or_at_delivery": 170,
+    "complete_delivery_after_last_order_created": 897
+  }
+}

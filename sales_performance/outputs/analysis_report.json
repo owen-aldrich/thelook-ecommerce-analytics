@@ -1,0 +1,48 @@
+{
+  "stage": "sales_performance_analysis",
+  "status": "passed",
+  "input": "sales_transactions.csv from notebook 02",
+  "prepared_input_sha256": "f13dd0b81e1ac852cef1defe51c263e8c301b3016f8734d6d3bf46c6163e47a7",
+  "transformation_report_sha256": "230d01bbdc207c2bd598722721ce77396d3fa28a3bd79eaf95948ba7aaa15b29",
+  "checks": {
+    "preparation_checks_passed": true,
+    "prepared_input_unchanged": true,
+    "unique_item_grain": true,
+    "transaction_rows_match_preparation": true,
+    "all_validated_orders_represented": true,
+    "timestamps_have_second_precision": true,
+    "no_missing_required_fields": true,
+    "category_analysis_preserves_item_grain": true,
+    "monthly_revenue_matches_items": true,
+    "category_revenue_matches_items": true,
+    "monthly_completed_orders_match": true,
+    "monthly_total_orders_match": true,
+    "status_total_orders_match": true,
+    "status_shares_sum_100": true,
+    "category_revenue_shares_sum_100": true,
+    "no_infinite_aov_or_growth": true,
+    "unique_month_and_category_grains": true,
+    "roundtrip_monthly_sales.csv": true,
+    "roundtrip_category_performance.csv": true,
+    "roundtrip_order_status.csv": true
+  },
+  "summary": {
+    "total_orders": 125226,
+    "completed_orders": 31354,
+    "items": 181759,
+    "completed_revenue_microunits": 2715783746481,
+    "completed_revenue": 2715783.746481,
+    "overall_aov": 86.61681911338266,
+    "completion_rate_pct": 25.037931419992653,
+    "first_timestamp_utc": "2019-01-06T05:30:00+00:00",
+    "last_timestamp_utc": "2024-01-17T19:46:14+00:00",
+    "months": 61,
+    "categories": 26,
+    "statuses": 5
+  },
+  "output_rows": {
+    "monthly_sales.csv": 61,
+    "category_performance.csv": 26,
+    "order_status.csv": 5
+  }
+}

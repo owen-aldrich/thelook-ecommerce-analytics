@@ -1,0 +1,1849 @@
+{
+  "stage": "customer_retention_analysis",
+  "status": "passed",
+  "checks": {
+    "unique_customers": true,
+    "unique_orders": true,
+    "order_customer_counts_reconcile": true,
+    "repeat_count_reconciles": true,
+    "repeat_within_total": true,
+    "rpr_within_bounds": true,
+    "month_zero_100": true,
+    "cohort_bounds": true,
+    "active_not_exceed_cohort": true,
+    "future_is_blank": true,
+    "unique_cohort_cells": true,
+    "nonnegative_intervals": true,
+    "interval_count_equals_repeat": true,
+    "q4_primary_denominator": true,
+    "primary_factors_reconcile": true,
+    "delivery_factor_reconciles": true,
+    "delivery_no_prior_repeat": true,
+    "all_source_hashes_unchanged": true,
+    "prepared_inputs_unchanged": true,
+    "cohort_roundtrip": true
+  },
+  "preparation_sha256": "38ebceeef04209f970fbe83cbdd8efa8a995d0b7ba1d707eddad527a039a0027",
+  "cohort_csv_sha256": "f4c8e6ec021dcf00e9e953eb5eff07e334fc7aa8fed44972aff81f9fae03fbd1",
+  "summary": {
+    "total_customers": 27703,
+    "repeat_customers": 3309,
+    "one_time_customers": 24394,
+    "repeat_purchase_rate_pct": 11.944554741363751,
+    "completed_orders": 31354,
+    "mean_days_to_second": 286.93774554245994,
+    "median_days_to_second": 189.0,
+    "cohorts": 60,
+    "cutoff": "2023-12-31 23:59:59.999999+00:00",
+    "month1_retention_pct": 1.300103842159917,
+    "month1_active_customers": 313,
+    "month1_eligible_customers": 24075,
+    "eligible90": 21423,
+    "repeat90": 626,
+    "rpr90_pct": 2.922093077533492,
+    "delivery_eligible90": 21266,
+    "delivery_repeat90": 621,
+    "interval_outliers_iqr": 129,
+    "modal_30day_bin": [
+      0.0,
+      30.0
+    ],
+    "modal_30day_customers": 524
+  },
+  "q1_distribution": [
+    {
+      "total_orders": 1,
+      "customers": 24394
+    },
+    {
+      "total_orders": 2,
+      "customers": 2978
+    },
+    {
+      "total_orders": 3,
+      "customers": 320
+    },
+    {
+      "total_orders": 4,
+      "customers": 11
+    }
+  ],
+  "horizon_sensitivity": [
+    {
+      "horizon_days": 30,
+      "eligible_customers": 24116,
+      "repeat_customers": 300,
+      "rpr_pct": 1.2439873942610713
+    },
+    {
+      "horizon_days": 60,
+      "eligible_customers": 22681,
+      "repeat_customers": 488,
+      "rpr_pct": 2.15158061813853
+    },
+    {
+      "horizon_days": 90,
+      "eligible_customers": 21423,
+      "repeat_customers": 626,
+      "rpr_pct": 2.922093077533492
+    },
+    {
+      "horizon_days": 180,
+      "eligible_customers": 18229,
+      "repeat_customers": 888,
+      "rpr_pct": 4.871358823852104
+    }
+  ],
+  "cohort_curve": [
+    {
+      "cohort_index": 0,
+      "active_customers": 25812.0,
+      "eligible_customers": 25812,
+      "eligible_cohorts": 60,
+      "retention_pct": 100.0
+    },
+    {
+      "cohort_index": 1,
+      "active_customers": 313.0,
+      "eligible_customers": 24075,
+      "eligible_cohorts": 59,
+      "retention_pct": 1.300103842159917
+    },
+    {
+      "cohort_index": 2,
+      "active_customers": 247.0,
+      "eligible_customers": 22631,
+      "eligible_cohorts": 58,
+      "retention_pct": 1.0914232689673458
+    },
+    {
+      "cohort_index": 3,
+      "active_customers": 214.0,
+      "eligible_customers": 21366,
+      "eligible_cohorts": 57,
+      "retention_pct": 1.001591313301507
+    },
+    {
+      "cohort_index": 4,
+      "active_customers": 194.0,
+      "eligible_customers": 20198,
+      "eligible_cohorts": 56,
+      "retention_pct": 0.9604911377364096
+    },
+    {
+      "cohort_index": 5,
+      "active_customers": 190.0,
+      "eligible_customers": 19145,
+      "eligible_cohorts": 55,
+      "retention_pct": 0.9924262209454165
+    },
+    {
+      "cohort_index": 6,
+      "active_customers": 157.0,
+      "eligible_customers": 18080,
+      "eligible_cohorts": 54,
+      "retention_pct": 0.8683628318584071
+    },
+    {
+      "cohort_index": 7,
+      "active_customers": 126.0,
+      "eligible_customers": 17135,
+      "eligible_cohorts": 53,
+      "retention_pct": 0.7353370294718412
+    },
+    {
+      "cohort_index": 8,
+      "active_customers": 123.0,
+      "eligible_customers": 16215,
+      "eligible_cohorts": 52,
+      "retention_pct": 0.7585568917668826
+    },
+    {
+      "cohort_index": 9,
+      "active_customers": 119.0,
+      "eligible_customers": 15419,
+      "eligible_cohorts": 51,
+      "retention_pct": 0.7717750826901874
+    },
+    {
+      "cohort_index": 10,
+      "active_customers": 124.0,
+      "eligible_customers": 14625,
+      "eligible_cohorts": 50,
+      "retention_pct": 0.8478632478632478
+    },
+    {
+      "cohort_index": 11,
+      "active_customers": 104.0,
+      "eligible_customers": 13910,
+      "eligible_cohorts": 49,
+      "retention_pct": 0.7476635514018692
+    },
+    {
+      "cohort_index": 12,
+      "active_customers": 95.0,
+      "eligible_customers": 13165,
+      "eligible_cohorts": 48,
+      "retention_pct": 0.7216103304215724
+    },
+    {
+      "cohort_index": 13,
+      "active_customers": 95.0,
+      "eligible_customers": 12504,
+      "eligible_cohorts": 47,
+      "retention_pct": 0.7597568777991043
+    },
+    {
+      "cohort_index": 14,
+      "active_customers": 90.0,
+      "eligible_customers": 11837,
+      "eligible_cohorts": 46,
+      "retention_pct": 0.7603277857565262
+    },
+    {
+      "cohort_index": 15,
+      "active_customers": 61.0,
+      "eligible_customers": 11150,
+      "eligible_cohorts": 45,
+      "retention_pct": 0.547085201793722
+    },
+    {
+      "cohort_index": 16,
+      "active_customers": 65.0,
+      "eligible_customers": 10614,
+      "eligible_cohorts": 44,
+      "retention_pct": 0.6123987186734502
+    },
+    {
+      "cohort_index": 17,
+      "active_customers": 66.0,
+      "eligible_customers": 9992,
+      "eligible_cohorts": 43,
+      "retention_pct": 0.6605284227381906
+    },
+    {
+      "cohort_index": 18,
+      "active_customers": 61.0,
+      "eligible_customers": 9441,
+      "eligible_cohorts": 42,
+      "retention_pct": 0.6461179959750027
+    },
+    {
+      "cohort_index": 19,
+      "active_customers": 56.0,
+      "eligible_customers": 8904,
+      "eligible_cohorts": 41,
+      "retention_pct": 0.628930817610063
+    },
+    {
+      "cohort_index": 20,
+      "active_customers": 59.0,
+      "eligible_customers": 8381,
+      "eligible_cohorts": 40,
+      "retention_pct": 0.7039732728791314
+    },
+    {
+      "cohort_index": 21,
+      "active_customers": 41.0,
+      "eligible_customers": 7910,
+      "eligible_cohorts": 39,
+      "retention_pct": 0.5183312262958281
+    },
+    {
+      "cohort_index": 22,
+      "active_customers": 35.0,
+      "eligible_customers": 7446,
+      "eligible_cohorts": 38,
+      "retention_pct": 0.47005103411227506
+    },
+    {
+      "cohort_index": 23,
+      "active_customers": 34.0,
+      "eligible_customers": 7066,
+      "eligible_cohorts": 37,
+      "retention_pct": 0.4811774695726012
+    },
+    {
+      "cohort_index": 24,
+      "active_customers": 31.0,
+      "eligible_customers": 6620,
+      "eligible_cohorts": 36,
+      "retention_pct": 0.4682779456193354
+    },
+    {
+      "cohort_index": 25,
+      "active_customers": 35.0,
+      "eligible_customers": 6200,
+      "eligible_cohorts": 35,
+      "retention_pct": 0.564516129032258
+    },
+    {
+      "cohort_index": 26,
+      "active_customers": 30.0,
+      "eligible_customers": 5819,
+      "eligible_cohorts": 34,
+      "retention_pct": 0.5155525004296271
+    },
+    {
+      "cohort_index": 27,
+      "active_customers": 26.0,
+      "eligible_customers": 5444,
+      "eligible_cohorts": 33,
+      "retention_pct": 0.4775900073475386
+    },
+    {
+      "cohort_index": 28,
+      "active_customers": 31.0,
+      "eligible_customers": 5112,
+      "eligible_cohorts": 32,
+      "retention_pct": 0.6064162754303599
+    },
+    {
+      "cohort_index": 29,
+      "active_customers": 31.0,
+      "eligible_customers": 4760,
+      "eligible_cohorts": 31,
+      "retention_pct": 0.6512605042016807
+    },
+    {
+      "cohort_index": 30,
+      "active_customers": 20.0,
+      "eligible_customers": 4458,
+      "eligible_cohorts": 30,
+      "retention_pct": 0.44863167339614174
+    },
+    {
+      "cohort_index": 31,
+      "active_customers": 22.0,
+      "eligible_customers": 4152,
+      "eligible_cohorts": 29,
+      "retention_pct": 0.5298651252408477
+    },
+    {
+      "cohort_index": 32,
+      "active_customers": 20.0,
+      "eligible_customers": 3802,
+      "eligible_cohorts": 28,
+      "retention_pct": 0.5260389268805892
+    },
+    {
+      "cohort_index": 33,
+      "active_customers": 24.0,
+      "eligible_customers": 3528,
+      "eligible_cohorts": 27,
+      "retention_pct": 0.6802721088435374
+    },
+    {
+      "cohort_index": 34,
+      "active_customers": 14.0,
+      "eligible_customers": 3269,
+      "eligible_cohorts": 26,
+      "retention_pct": 0.4282655246252677
+    },
+    {
+      "cohort_index": 35,
+      "active_customers": 14.0,
+      "eligible_customers": 3022,
+      "eligible_cohorts": 25,
+      "retention_pct": 0.4632693580410324
+    },
+    {
+      "cohort_index": 36,
+      "active_customers": 19.0,
+      "eligible_customers": 2725,
+      "eligible_cohorts": 24,
+      "retention_pct": 0.6972477064220184
+    },
+    {
+      "cohort_index": 37,
+      "active_customers": 8.0,
+      "eligible_customers": 2502,
+      "eligible_cohorts": 23,
+      "retention_pct": 0.31974420463629094
+    },
+    {
+      "cohort_index": 38,
+      "active_customers": 14.0,
+      "eligible_customers": 2292,
+      "eligible_cohorts": 22,
+      "retention_pct": 0.6108202443280977
+    },
+    {
+      "cohort_index": 39,
+      "active_customers": 13.0,
+      "eligible_customers": 2093,
+      "eligible_cohorts": 21,
+      "retention_pct": 0.6211180124223602
+    },
+    {
+      "cohort_index": 40,
+      "active_customers": 5.0,
+      "eligible_customers": 1877,
+      "eligible_cohorts": 20,
+      "retention_pct": 0.26638252530633993
+    },
+    {
+      "cohort_index": 41,
+      "active_customers": 7.0,
+      "eligible_customers": 1684,
+      "eligible_cohorts": 19,
+      "retention_pct": 0.4156769596199525
+    },
+    {
+      "cohort_index": 42,
+      "active_customers": 9.0,
+      "eligible_customers": 1492,
+      "eligible_cohorts": 18,
+      "retention_pct": 0.6032171581769437
+    },
+    {
+      "cohort_index": 43,
+      "active_customers": 6.0,
+      "eligible_customers": 1301,
+      "eligible_cohorts": 17,
+      "retention_pct": 0.4611837048424289
+    },
+    {
+      "cohort_index": 44,
+      "active_customers": 4.0,
+      "eligible_customers": 1144,
+      "eligible_cohorts": 16,
+      "retention_pct": 0.34965034965034963
+    },
+    {
+      "cohort_index": 45,
+      "active_customers": 5.0,
+      "eligible_customers": 981,
+      "eligible_cohorts": 15,
+      "retention_pct": 0.509683995922528
+    },
+    {
+      "cohort_index": 46,
+      "active_customers": 2.0,
+      "eligible_customers": 842,
+      "eligible_cohorts": 14,
+      "retention_pct": 0.23752969121140144
+    },
+    {
+      "cohort_index": 47,
+      "active_customers": 3.0,
+      "eligible_customers": 731,
+      "eligible_cohorts": 13,
+      "retention_pct": 0.4103967168262654
+    },
+    {
+      "cohort_index": 48,
+      "active_customers": 4.0,
+      "eligible_customers": 616,
+      "eligible_cohorts": 12,
+      "retention_pct": 0.6493506493506493
+    },
+    {
+      "cohort_index": 49,
+      "active_customers": 1.0,
+      "eligible_customers": 511,
+      "eligible_cohorts": 11,
+      "retention_pct": 0.19569471624266144
+    },
+    {
+      "cohort_index": 50,
+      "active_customers": 1.0,
+      "eligible_customers": 420,
+      "eligible_cohorts": 10,
+      "retention_pct": 0.2380952380952381
+    },
+    {
+      "cohort_index": 51,
+      "active_customers": 1.0,
+      "eligible_customers": 332,
+      "eligible_cohorts": 9,
+      "retention_pct": 0.30120481927710846
+    },
+    {
+      "cohort_index": 52,
+      "active_customers": 1.0,
+      "eligible_customers": 249,
+      "eligible_cohorts": 8,
+      "retention_pct": 0.4016064257028112
+    },
+    {
+      "cohort_index": 53,
+      "active_customers": 0.0,
+      "eligible_customers": 205,
+      "eligible_cohorts": 7,
+      "retention_pct": 0.0
+    },
+    {
+      "cohort_index": 54,
+      "active_customers": 1.0,
+      "eligible_customers": 149,
+      "eligible_cohorts": 6,
+      "retention_pct": 0.6711409395973155
+    },
+    {
+      "cohort_index": 55,
+      "active_customers": 0.0,
+      "eligible_customers": 102,
+      "eligible_cohorts": 5,
+      "retention_pct": 0.0
+    },
+    {
+      "cohort_index": 56,
+      "active_customers": 0.0,
+      "eligible_customers": 56,
+      "eligible_cohorts": 4,
+      "retention_pct": 0.0
+    },
+    {
+      "cohort_index": 57,
+      "active_customers": 0.0,
+      "eligible_customers": 29,
+      "eligible_cohorts": 3,
+      "retention_pct": 0.0
+    },
+    {
+      "cohort_index": 58,
+      "active_customers": 0.0,
+      "eligible_customers": 15,
+      "eligible_cohorts": 2,
+      "retention_pct": 0.0
+    },
+    {
+      "cohort_index": 59,
+      "active_customers": 0.0,
+      "eligible_customers": 5,
+      "eligible_cohorts": 1,
+      "retention_pct": 0.0
+    }
+  ],
+  "month1_best": {
+    "cohort_month": "2023-11-01",
+    "cohort_index": 1,
+    "cohort_customers": 1444,
+    "active_customers": 58.0,
+    "retention_pct": 4.016620498614958,
+    "is_observed": 1,
+    "is_partial_start_cohort": 0,
+    "observation_cutoff": "2023-12-31"
+  },
+  "month1_worst": {
+    "cohort_month": "2019-12-01",
+    "cohort_index": 1,
+    "cohort_customers": 105,
+    "active_customers": 0.0,
+    "retention_pct": 0.0,
+    "is_observed": 1,
+    "is_partial_start_cohort": 0,
+    "observation_cutoff": "2023-12-31"
+  },
+  "matched_cohort_transitions": [
+    {
+      "cohort_index": 1,
+      "previous_active": 24075.0,
+      "current_active": 313.0,
+      "eligible_customers": 24075,
+      "eligible_cohorts": 59,
+      "previous_rate_pct": 100.0,
+      "current_rate_pct": 1.300103842159917,
+      "change_pp": -98.69989615784009
+    },
+    {
+      "cohort_index": 2,
+      "previous_active": 255.0,
+      "current_active": 247.0,
+      "eligible_customers": 22631,
+      "eligible_cohorts": 58,
+      "previous_rate_pct": 1.1267730104723608,
+      "current_rate_pct": 1.0914232689673458,
+      "change_pp": -0.03534974150501502
+    },
+    {
+      "cohort_index": 3,
+      "previous_active": 205.0,
+      "current_active": 214.0,
+      "eligible_customers": 21366,
+      "eligible_cohorts": 57,
+      "previous_rate_pct": 0.959468314143967,
+      "current_rate_pct": 1.001591313301507,
+      "change_pp": 0.04212299915754003
+    },
+    {
+      "cohort_index": 4,
+      "previous_active": 185.0,
+      "current_active": 194.0,
+      "eligible_customers": 20198,
+      "eligible_cohorts": 56,
+      "previous_rate_pct": 0.9159322705218338,
+      "current_rate_pct": 0.9604911377364096,
+      "change_pp": 0.044558867214575804
+    },
+    {
+      "cohort_index": 5,
+      "previous_active": 177.0,
+      "current_active": 190.0,
+      "eligible_customers": 19145,
+      "eligible_cohorts": 55,
+      "previous_rate_pct": 0.9245233742491513,
+      "current_rate_pct": 0.9924262209454165,
+      "change_pp": 0.06790284669626523
+    },
+    {
+      "cohort_index": 6,
+      "previous_active": 172.0,
+      "current_active": 157.0,
+      "eligible_customers": 18080,
+      "eligible_cohorts": 54,
+      "previous_rate_pct": 0.9513274336283186,
+      "current_rate_pct": 0.8683628318584071,
+      "change_pp": -0.0829646017699115
+    },
+    {
+      "cohort_index": 7,
+      "previous_active": 149.0,
+      "current_active": 126.0,
+      "eligible_customers": 17135,
+      "eligible_cohorts": 53,
+      "previous_rate_pct": 0.8695652173913043,
+      "current_rate_pct": 0.7353370294718412,
+      "change_pp": -0.13422818791946312
+    },
+    {
+      "cohort_index": 8,
+      "previous_active": 112.0,
+      "current_active": 123.0,
+      "eligible_customers": 16215,
+      "eligible_cohorts": 52,
+      "previous_rate_pct": 0.690718470551958,
+      "current_rate_pct": 0.7585568917668826,
+      "change_pp": 0.06783842121492456
+    },
+    {
+      "cohort_index": 9,
+      "previous_active": 112.0,
+      "current_active": 119.0,
+      "eligible_customers": 15419,
+      "eligible_cohorts": 51,
+      "previous_rate_pct": 0.726376548414294,
+      "current_rate_pct": 0.7717750826901874,
+      "change_pp": 0.045398534275893354
+    },
+    {
+      "cohort_index": 10,
+      "previous_active": 108.0,
+      "current_active": 124.0,
+      "eligible_customers": 14625,
+      "eligible_cohorts": 50,
+      "previous_rate_pct": 0.7384615384615384,
+      "current_rate_pct": 0.8478632478632478,
+      "change_pp": 0.10940170940170946
+    },
+    {
+      "cohort_index": 11,
+      "previous_active": 112.0,
+      "current_active": 104.0,
+      "eligible_customers": 13910,
+      "eligible_cohorts": 49,
+      "previous_rate_pct": 0.805176132278936,
+      "current_rate_pct": 0.7476635514018692,
+      "change_pp": -0.05751258087706679
+    },
+    {
+      "cohort_index": 12,
+      "previous_active": 93.0,
+      "current_active": 95.0,
+      "eligible_customers": 13165,
+      "eligible_cohorts": 48,
+      "previous_rate_pct": 0.7064185339916446,
+      "current_rate_pct": 0.7216103304215724,
+      "change_pp": 0.01519179642992785
+    },
+    {
+      "cohort_index": 13,
+      "previous_active": 91.0,
+      "current_active": 95.0,
+      "eligible_customers": 12504,
+      "eligible_cohorts": 47,
+      "previous_rate_pct": 0.7277671145233525,
+      "current_rate_pct": 0.7597568777991043,
+      "change_pp": 0.03198976327575176
+    },
+    {
+      "cohort_index": 14,
+      "previous_active": 91.0,
+      "current_active": 90.0,
+      "eligible_customers": 11837,
+      "eligible_cohorts": 46,
+      "previous_rate_pct": 0.768775872264932,
+      "current_rate_pct": 0.7603277857565262,
+      "change_pp": -0.008448086508405894
+    },
+    {
+      "cohort_index": 15,
+      "previous_active": 81.0,
+      "current_active": 61.0,
+      "eligible_customers": 11150,
+      "eligible_cohorts": 45,
+      "previous_rate_pct": 0.726457399103139,
+      "current_rate_pct": 0.547085201793722,
+      "change_pp": -0.179372197309417
+    },
+    {
+      "cohort_index": 16,
+      "previous_active": 53.0,
+      "current_active": 65.0,
+      "eligible_customers": 10614,
+      "eligible_cohorts": 44,
+      "previous_rate_pct": 0.49934049368758243,
+      "current_rate_pct": 0.6123987186734502,
+      "change_pp": 0.11305822498586776
+    },
+    {
+      "cohort_index": 17,
+      "previous_active": 59.0,
+      "current_active": 66.0,
+      "eligible_customers": 9992,
+      "eligible_cohorts": 43,
+      "previous_rate_pct": 0.5904723779023219,
+      "current_rate_pct": 0.6605284227381906,
+      "change_pp": 0.07005604483586869
+    },
+    {
+      "cohort_index": 18,
+      "previous_active": 62.0,
+      "current_active": 61.0,
+      "eligible_customers": 9441,
+      "eligible_cohorts": 42,
+      "previous_rate_pct": 0.6567100942696749,
+      "current_rate_pct": 0.6461179959750027,
+      "change_pp": -0.010592098294672114
+    },
+    {
+      "cohort_index": 19,
+      "previous_active": 55.0,
+      "current_active": 56.0,
+      "eligible_customers": 8904,
+      "eligible_cohorts": 41,
+      "previous_rate_pct": 0.6176999101527404,
+      "current_rate_pct": 0.628930817610063,
+      "change_pp": 0.011230907457322581
+    },
+    {
+      "cohort_index": 20,
+      "previous_active": 53.0,
+      "current_active": 59.0,
+      "eligible_customers": 8381,
+      "eligible_cohorts": 40,
+      "previous_rate_pct": 0.6323827705524401,
+      "current_rate_pct": 0.7039732728791314,
+      "change_pp": 0.07159050232669129
+    },
+    {
+      "cohort_index": 21,
+      "previous_active": 53.0,
+      "current_active": 41.0,
+      "eligible_customers": 7910,
+      "eligible_cohorts": 39,
+      "previous_rate_pct": 0.6700379266750948,
+      "current_rate_pct": 0.5183312262958281,
+      "change_pp": -0.1517067003792667
+    },
+    {
+      "cohort_index": 22,
+      "previous_active": 40.0,
+      "current_active": 35.0,
+      "eligible_customers": 7446,
+      "eligible_cohorts": 38,
+      "previous_rate_pct": 0.5372011818426001,
+      "current_rate_pct": 0.47005103411227506,
+      "change_pp": -0.06715014773032507
+    },
+    {
+      "cohort_index": 23,
+      "previous_active": 34.0,
+      "current_active": 34.0,
+      "eligible_customers": 7066,
+      "eligible_cohorts": 37,
+      "previous_rate_pct": 0.4811774695726012,
+      "current_rate_pct": 0.4811774695726012,
+      "change_pp": 0.0
+    },
+    {
+      "cohort_index": 24,
+      "previous_active": 32.0,
+      "current_active": 31.0,
+      "eligible_customers": 6620,
+      "eligible_cohorts": 36,
+      "previous_rate_pct": 0.4833836858006042,
+      "current_rate_pct": 0.4682779456193354,
+      "change_pp": -0.015105740181268812
+    },
+    {
+      "cohort_index": 25,
+      "previous_active": 29.0,
+      "current_active": 35.0,
+      "eligible_customers": 6200,
+      "eligible_cohorts": 35,
+      "previous_rate_pct": 0.467741935483871,
+      "current_rate_pct": 0.564516129032258,
+      "change_pp": 0.09677419354838701
+    },
+    {
+      "cohort_index": 26,
+      "previous_active": 34.0,
+      "current_active": 30.0,
+      "eligible_customers": 5819,
+      "eligible_cohorts": 34,
+      "previous_rate_pct": 0.584292833820244,
+      "current_rate_pct": 0.5155525004296271,
+      "change_pp": -0.06874033339061691
+    },
+    {
+      "cohort_index": 27,
+      "previous_active": 28.0,
+      "current_active": 26.0,
+      "eligible_customers": 5444,
+      "eligible_cohorts": 33,
+      "previous_rate_pct": 0.5143277002204262,
+      "current_rate_pct": 0.4775900073475386,
+      "change_pp": -0.036737692872887584
+    },
+    {
+      "cohort_index": 28,
+      "previous_active": 24.0,
+      "current_active": 31.0,
+      "eligible_customers": 5112,
+      "eligible_cohorts": 32,
+      "previous_rate_pct": 0.4694835680751174,
+      "current_rate_pct": 0.6064162754303599,
+      "change_pp": 0.13693270735524254
+    },
+    {
+      "cohort_index": 29,
+      "previous_active": 31.0,
+      "current_active": 31.0,
+      "eligible_customers": 4760,
+      "eligible_cohorts": 31,
+      "previous_rate_pct": 0.6512605042016807,
+      "current_rate_pct": 0.6512605042016807,
+      "change_pp": 0.0
+    },
+    {
+      "cohort_index": 30,
+      "previous_active": 29.0,
+      "current_active": 20.0,
+      "eligible_customers": 4458,
+      "eligible_cohorts": 30,
+      "previous_rate_pct": 0.6505159264244056,
+      "current_rate_pct": 0.44863167339614174,
+      "change_pp": -0.20188425302826385
+    },
+    {
+      "cohort_index": 31,
+      "previous_active": 18.0,
+      "current_active": 22.0,
+      "eligible_customers": 4152,
+      "eligible_cohorts": 29,
+      "previous_rate_pct": 0.4335260115606936,
+      "current_rate_pct": 0.5298651252408477,
+      "change_pp": 0.09633911368015413
+    },
+    {
+      "cohort_index": 32,
+      "previous_active": 21.0,
+      "current_active": 20.0,
+      "eligible_customers": 3802,
+      "eligible_cohorts": 28,
+      "previous_rate_pct": 0.5523408732246186,
+      "current_rate_pct": 0.5260389268805892,
+      "change_pp": -0.02630194634402938
+    },
+    {
+      "cohort_index": 33,
+      "previous_active": 18.0,
+      "current_active": 24.0,
+      "eligible_customers": 3528,
+      "eligible_cohorts": 27,
+      "previous_rate_pct": 0.5102040816326531,
+      "current_rate_pct": 0.6802721088435374,
+      "change_pp": 0.17006802721088432
+    },
+    {
+      "cohort_index": 34,
+      "previous_active": 21.0,
+      "current_active": 14.0,
+      "eligible_customers": 3269,
+      "eligible_cohorts": 26,
+      "previous_rate_pct": 0.6423982869379015,
+      "current_rate_pct": 0.4282655246252677,
+      "change_pp": -0.21413276231263378
+    },
+    {
+      "cohort_index": 35,
+      "previous_active": 14.0,
+      "current_active": 14.0,
+      "eligible_customers": 3022,
+      "eligible_cohorts": 25,
+      "previous_rate_pct": 0.4632693580410324,
+      "current_rate_pct": 0.4632693580410324,
+      "change_pp": 0.0
+    },
+    {
+      "cohort_index": 36,
+      "previous_active": 14.0,
+      "current_active": 19.0,
+      "eligible_customers": 2725,
+      "eligible_cohorts": 24,
+      "previous_rate_pct": 0.5137614678899083,
+      "current_rate_pct": 0.6972477064220184,
+      "change_pp": 0.1834862385321101
+    },
+    {
+      "cohort_index": 37,
+      "previous_active": 17.0,
+      "current_active": 8.0,
+      "eligible_customers": 2502,
+      "eligible_cohorts": 23,
+      "previous_rate_pct": 0.6794564348521183,
+      "current_rate_pct": 0.31974420463629094,
+      "change_pp": -0.3597122302158273
+    },
+    {
+      "cohort_index": 38,
+      "previous_active": 7.0,
+      "current_active": 14.0,
+      "eligible_customers": 2292,
+      "eligible_cohorts": 22,
+      "previous_rate_pct": 0.30541012216404884,
+      "current_rate_pct": 0.6108202443280977,
+      "change_pp": 0.30541012216404884
+    },
+    {
+      "cohort_index": 39,
+      "previous_active": 12.0,
+      "current_active": 13.0,
+      "eligible_customers": 2093,
+      "eligible_cohorts": 21,
+      "previous_rate_pct": 0.5733397037744864,
+      "current_rate_pct": 0.6211180124223602,
+      "change_pp": 0.0477783086478738
+    },
+    {
+      "cohort_index": 40,
+      "previous_active": 13.0,
+      "current_active": 5.0,
+      "eligible_customers": 1877,
+      "eligible_cohorts": 20,
+      "previous_rate_pct": 0.6925945657964837,
+      "current_rate_pct": 0.26638252530633993,
+      "change_pp": -0.4262120404901438
+    },
+    {
+      "cohort_index": 41,
+      "previous_active": 5.0,
+      "current_active": 7.0,
+      "eligible_customers": 1684,
+      "eligible_cohorts": 19,
+      "previous_rate_pct": 0.29691211401425177,
+      "current_rate_pct": 0.4156769596199525,
+      "change_pp": 0.11876484560570072
+    },
+    {
+      "cohort_index": 42,
+      "previous_active": 5.0,
+      "current_active": 9.0,
+      "eligible_customers": 1492,
+      "eligible_cohorts": 18,
+      "previous_rate_pct": 0.3351206434316354,
+      "current_rate_pct": 0.6032171581769437,
+      "change_pp": 0.26809651474530827
+    },
+    {
+      "cohort_index": 43,
+      "previous_active": 8.0,
+      "current_active": 6.0,
+      "eligible_customers": 1301,
+      "eligible_cohorts": 17,
+      "previous_rate_pct": 0.6149116064565718,
+      "current_rate_pct": 0.4611837048424289,
+      "change_pp": -0.15372790161414296
+    },
+    {
+      "cohort_index": 44,
+      "previous_active": 6.0,
+      "current_active": 4.0,
+      "eligible_customers": 1144,
+      "eligible_cohorts": 16,
+      "previous_rate_pct": 0.5244755244755245,
+      "current_rate_pct": 0.34965034965034963,
+      "change_pp": -0.17482517482517484
+    },
+    {
+      "cohort_index": 45,
+      "previous_active": 4.0,
+      "current_active": 5.0,
+      "eligible_customers": 981,
+      "eligible_cohorts": 15,
+      "previous_rate_pct": 0.40774719673802245,
+      "current_rate_pct": 0.509683995922528,
+      "change_pp": 0.10193679918450554
+    },
+    {
+      "cohort_index": 46,
+      "previous_active": 5.0,
+      "current_active": 2.0,
+      "eligible_customers": 842,
+      "eligible_cohorts": 14,
+      "previous_rate_pct": 0.5938242280285035,
+      "current_rate_pct": 0.23752969121140144,
+      "change_pp": -0.3562945368171021
+    },
+    {
+      "cohort_index": 47,
+      "previous_active": 2.0,
+      "current_active": 3.0,
+      "eligible_customers": 731,
+      "eligible_cohorts": 13,
+      "previous_rate_pct": 0.27359781121751026,
+      "current_rate_pct": 0.4103967168262654,
+      "change_pp": 0.13679890560875513
+    },
+    {
+      "cohort_index": 48,
+      "previous_active": 3.0,
+      "current_active": 4.0,
+      "eligible_customers": 616,
+      "eligible_cohorts": 12,
+      "previous_rate_pct": 0.487012987012987,
+      "current_rate_pct": 0.6493506493506493,
+      "change_pp": 0.16233766233766234
+    },
+    {
+      "cohort_index": 49,
+      "previous_active": 4.0,
+      "current_active": 1.0,
+      "eligible_customers": 511,
+      "eligible_cohorts": 11,
+      "previous_rate_pct": 0.7827788649706457,
+      "current_rate_pct": 0.19569471624266144,
+      "change_pp": -0.5870841487279843
+    },
+    {
+      "cohort_index": 50,
+      "previous_active": 1.0,
+      "current_active": 1.0,
+      "eligible_customers": 420,
+      "eligible_cohorts": 10,
+      "previous_rate_pct": 0.2380952380952381,
+      "current_rate_pct": 0.2380952380952381,
+      "change_pp": 0.0
+    },
+    {
+      "cohort_index": 51,
+      "previous_active": 1.0,
+      "current_active": 1.0,
+      "eligible_customers": 332,
+      "eligible_cohorts": 9,
+      "previous_rate_pct": 0.30120481927710846,
+      "current_rate_pct": 0.30120481927710846,
+      "change_pp": 0.0
+    },
+    {
+      "cohort_index": 52,
+      "previous_active": 0.0,
+      "current_active": 1.0,
+      "eligible_customers": 249,
+      "eligible_cohorts": 8,
+      "previous_rate_pct": 0.0,
+      "current_rate_pct": 0.4016064257028112,
+      "change_pp": 0.4016064257028112
+    },
+    {
+      "cohort_index": 53,
+      "previous_active": 0.0,
+      "current_active": 0.0,
+      "eligible_customers": 205,
+      "eligible_cohorts": 7,
+      "previous_rate_pct": 0.0,
+      "current_rate_pct": 0.0,
+      "change_pp": 0.0
+    },
+    {
+      "cohort_index": 54,
+      "previous_active": 0.0,
+      "current_active": 1.0,
+      "eligible_customers": 149,
+      "eligible_cohorts": 6,
+      "previous_rate_pct": 0.0,
+      "current_rate_pct": 0.6711409395973155,
+      "change_pp": 0.6711409395973155
+    },
+    {
+      "cohort_index": 55,
+      "previous_active": 1.0,
+      "current_active": 0.0,
+      "eligible_customers": 102,
+      "eligible_cohorts": 5,
+      "previous_rate_pct": 0.9803921568627451,
+      "current_rate_pct": 0.0,
+      "change_pp": -0.9803921568627451
+    },
+    {
+      "cohort_index": 56,
+      "previous_active": 0.0,
+      "current_active": 0.0,
+      "eligible_customers": 56,
+      "eligible_cohorts": 4,
+      "previous_rate_pct": 0.0,
+      "current_rate_pct": 0.0,
+      "change_pp": 0.0
+    },
+    {
+      "cohort_index": 57,
+      "previous_active": 0.0,
+      "current_active": 0.0,
+      "eligible_customers": 29,
+      "eligible_cohorts": 3,
+      "previous_rate_pct": 0.0,
+      "current_rate_pct": 0.0,
+      "change_pp": 0.0
+    },
+    {
+      "cohort_index": 58,
+      "previous_active": 0.0,
+      "current_active": 0.0,
+      "eligible_customers": 15,
+      "eligible_cohorts": 2,
+      "previous_rate_pct": 0.0,
+      "current_rate_pct": 0.0,
+      "change_pp": 0.0
+    },
+    {
+      "cohort_index": 59,
+      "previous_active": 0.0,
+      "current_active": 0.0,
+      "eligible_customers": 5,
+      "eligible_cohorts": 1,
+      "previous_rate_pct": 0.0,
+      "current_rate_pct": 0.0,
+      "change_pp": 0.0
+    }
+  ],
+  "largest_postbaseline_drop": {
+    "cohort_index": 40.0,
+    "previous_active": 13.0,
+    "current_active": 5.0,
+    "eligible_customers": 1877.0,
+    "eligible_cohorts": 20.0,
+    "previous_rate_pct": 0.6925945657964837,
+    "current_rate_pct": 0.26638252530633993,
+    "change_pp": -0.4262120404901438
+  },
+  "interval_bands": [
+    {
+      "days_band": "0-30",
+      "customers": 528,
+      "share_pct": 15.956482320942882
+    },
+    {
+      "days_band": ">30-60",
+      "customers": 297,
+      "share_pct": 8.975521305530371
+    },
+    {
+      "days_band": ">60-90",
+      "customers": 240,
+      "share_pct": 7.252946509519492
+    },
+    {
+      "days_band": ">90-180",
+      "customers": 547,
+      "share_pct": 16.530673919613175
+    },
+    {
+      "days_band": ">180-365",
+      "customers": 716,
+      "share_pct": 21.637957086733152
+    },
+    {
+      "days_band": ">365-730",
+      "customers": 671,
+      "share_pct": 20.27802961619825
+    },
+    {
+      "days_band": ">730",
+      "customers": 310,
+      "share_pct": 9.368389241462678
+    }
+  ],
+  "factor_tables": {
+    "traffic_source": [
+      {
+        "traffic_source": "Display",
+        "customers": 854,
+        "repeat_customers": 28,
+        "rpr_pct": 3.278688524590164,
+        "ci_low_pct": 2.2779976290353185,
+        "ci_high_pct": 4.697835671657958
+      },
+      {
+        "traffic_source": "Email",
+        "customers": 1020,
+        "repeat_customers": 28,
+        "rpr_pct": 2.7450980392156863,
+        "ci_low_pct": 1.9059587629488683,
+        "ci_high_pct": 3.9388516061551027
+      },
+      {
+        "traffic_source": "Facebook",
+        "customers": 1260,
+        "repeat_customers": 35,
+        "rpr_pct": 2.7777777777777777,
+        "ci_low_pct": 2.0039886441783077,
+        "ci_high_pct": 3.8386422677967365
+      },
+      {
+        "traffic_source": "Organic",
+        "customers": 3233,
+        "repeat_customers": 97,
+        "rpr_pct": 3.0003093102381686,
+        "ci_low_pct": 2.4657384038418844,
+        "ci_high_pct": 3.646442062449701
+      },
+      {
+        "traffic_source": "Search",
+        "customers": 15056,
+        "repeat_customers": 438,
+        "rpr_pct": 2.9091392136025505,
+        "ci_low_pct": 2.6524614221271907,
+        "ci_high_pct": 3.1898417266655557
+      }
+    ],
+    "first_purchase_category": [
+      {
+        "first_purchase_category": "Accessories",
+        "customers": 830,
+        "repeat_customers": 25,
+        "rpr_pct": 3.0120481927710845,
+        "ci_low_pct": 2.048378962230989,
+        "ci_high_pct": 4.40867475156789
+      },
+      {
+        "first_purchase_category": "Active",
+        "customers": 767,
+        "repeat_customers": 20,
+        "rpr_pct": 2.607561929595828,
+        "ci_low_pct": 1.6942209600748035,
+        "ci_high_pct": 3.993276964271782
+      },
+      {
+        "first_purchase_category": "Blazers & Jackets",
+        "customers": 283,
+        "repeat_customers": 10,
+        "rpr_pct": 3.53356890459364,
+        "ci_low_pct": 1.930467083556834,
+        "ci_high_pct": 6.381298016066095
+      },
+      {
+        "first_purchase_category": "Clothing Sets",
+        "customers": 14,
+        "repeat_customers": 0,
+        "rpr_pct": 0.0,
+        "ci_low_pct": 0.0,
+        "ci_high_pct": 21.531701192718142
+      },
+      {
+        "first_purchase_category": "Dresses",
+        "customers": 422,
+        "repeat_customers": 13,
+        "rpr_pct": 3.080568720379147,
+        "ci_low_pct": 1.8089670528677544,
+        "ci_high_pct": 5.198709040778334
+      },
+      {
+        "first_purchase_category": "Fashion Hoodies & Sweatshirts",
+        "customers": 984,
+        "repeat_customers": 34,
+        "rpr_pct": 3.4552845528455287,
+        "ci_low_pct": 2.483011915548537,
+        "ci_high_pct": 4.789571057268159
+      },
+      {
+        "first_purchase_category": "Intimates",
+        "customers": 1125,
+        "repeat_customers": 39,
+        "rpr_pct": 3.4666666666666663,
+        "ci_low_pct": 2.54616865858422,
+        "ci_high_pct": 4.703883075866388
+      },
+      {
+        "first_purchase_category": "Jeans",
+        "customers": 1084,
+        "repeat_customers": 32,
+        "rpr_pct": 2.952029520295203,
+        "ci_low_pct": 2.0987097167908835,
+        "ci_high_pct": 4.137639398742112
+      },
+      {
+        "first_purchase_category": "Jumpsuits & Rompers",
+        "customers": 90,
+        "repeat_customers": 3,
+        "rpr_pct": 3.3333333333333335,
+        "ci_low_pct": 1.1400183632439498,
+        "ci_high_pct": 9.347441356112924
+      },
+      {
+        "first_purchase_category": "Leggings",
+        "customers": 274,
+        "repeat_customers": 3,
+        "rpr_pct": 1.094890510948905,
+        "ci_low_pct": 0.3730402858773976,
+        "ci_high_pct": 3.1691218669463694
+      },
+      {
+        "first_purchase_category": "Maternity",
+        "customers": 425,
+        "repeat_customers": 9,
+        "rpr_pct": 2.1176470588235294,
+        "ci_low_pct": 1.1180088805012578,
+        "ci_high_pct": 3.975153723126748
+      },
+      {
+        "first_purchase_category": "Mixed categories",
+        "customers": 6110,
+        "repeat_customers": 172,
+        "rpr_pct": 2.8150572831423895,
+        "ci_low_pct": 2.429034770973956,
+        "ci_high_pct": 3.260376613187517
+      },
+      {
+        "first_purchase_category": "Outerwear & Coats",
+        "customers": 741,
+        "repeat_customers": 24,
+        "rpr_pct": 3.2388663967611335,
+        "ci_low_pct": 2.1860013916088263,
+        "ci_high_pct": 4.774082470517029
+      },
+      {
+        "first_purchase_category": "Pants",
+        "customers": 662,
+        "repeat_customers": 18,
+        "rpr_pct": 2.719033232628399,
+        "ci_low_pct": 1.726707563787664,
+        "ci_high_pct": 4.256937795709249
+      },
+      {
+        "first_purchase_category": "Pants & Capris",
+        "customers": 280,
+        "repeat_customers": 5,
+        "rpr_pct": 1.7857142857142856,
+        "ci_low_pct": 0.7650904801954455,
+        "ci_high_pct": 4.111432200060021
+      },
+      {
+        "first_purchase_category": "Plus",
+        "customers": 355,
+        "repeat_customers": 12,
+        "rpr_pct": 3.3802816901408446,
+        "ci_low_pct": 1.9440303800202758,
+        "ci_high_pct": 5.814713310789263
+      },
+      {
+        "first_purchase_category": "Shorts",
+        "customers": 962,
+        "repeat_customers": 27,
+        "rpr_pct": 2.806652806652807,
+        "ci_low_pct": 1.9359490604327227,
+        "ci_high_pct": 4.052776212945439
+      },
+      {
+        "first_purchase_category": "Skirts",
+        "customers": 176,
+        "repeat_customers": 6,
+        "rpr_pct": 3.4090909090909087,
+        "ci_low_pct": 1.5715845261067427,
+        "ci_high_pct": 7.237055966415565
+      },
+      {
+        "first_purchase_category": "Sleep & Lounge",
+        "customers": 976,
+        "repeat_customers": 30,
+        "rpr_pct": 3.0737704918032787,
+        "ci_low_pct": 2.1614302647109707,
+        "ci_high_pct": 4.354071832770907
+      },
+      {
+        "first_purchase_category": "Socks",
+        "customers": 529,
+        "repeat_customers": 13,
+        "rpr_pct": 2.4574669187145557,
+        "ci_low_pct": 1.441668362954773,
+        "ci_high_pct": 4.158795264509749
+      },
+      {
+        "first_purchase_category": "Socks & Hosiery",
+        "customers": 311,
+        "repeat_customers": 11,
+        "rpr_pct": 3.536977491961415,
+        "ci_low_pct": 1.9862478086189135,
+        "ci_high_pct": 6.2215620868968005
+      },
+      {
+        "first_purchase_category": "Suits",
+        "customers": 76,
+        "repeat_customers": 2,
+        "rpr_pct": 2.631578947368421,
+        "ci_low_pct": 0.7246507130607822,
+        "ci_high_pct": 9.096795750937932
+      },
+      {
+        "first_purchase_category": "Suits & Sport Coats",
+        "customers": 403,
+        "repeat_customers": 7,
+        "rpr_pct": 1.7369727047146404,
+        "ci_low_pct": 0.8438704023926458,
+        "ci_high_pct": 3.5415218485472777
+      },
+      {
+        "first_purchase_category": "Sweaters",
+        "customers": 943,
+        "repeat_customers": 33,
+        "rpr_pct": 3.4994697773064685,
+        "ci_low_pct": 2.502496126382716,
+        "ci_high_pct": 4.8737746247122935
+      },
+      {
+        "first_purchase_category": "Swim",
+        "customers": 974,
+        "repeat_customers": 27,
+        "rpr_pct": 2.772073921971253,
+        "ci_low_pct": 1.912011849813921,
+        "ci_high_pct": 4.003220228674047
+      },
+      {
+        "first_purchase_category": "Tops & Tees",
+        "customers": 1006,
+        "repeat_customers": 31,
+        "rpr_pct": 3.081510934393638,
+        "ci_low_pct": 2.1792604558074453,
+        "ci_high_pct": 4.340732382673362
+      },
+      {
+        "first_purchase_category": "Underwear",
+        "customers": 621,
+        "repeat_customers": 20,
+        "rpr_pct": 3.22061191626409,
+        "ci_low_pct": 2.094351272219702,
+        "ci_high_pct": 4.9220829728753746
+      }
+    ],
+    "first_value_band": [
+      {
+        "first_value_band": "Q1 lowest",
+        "customers": 5361,
+        "repeat_customers": 154,
+        "rpr_pct": 2.872598395821675,
+        "ci_low_pct": 2.4580949795778246,
+        "ci_high_pct": 3.354594811673421
+      },
+      {
+        "first_value_band": "Q2",
+        "customers": 5380,
+        "repeat_customers": 165,
+        "rpr_pct": 3.066914498141264,
+        "ci_low_pct": 2.6386161396663144,
+        "ci_high_pct": 3.5621903625160685
+      },
+      {
+        "first_value_band": "Q3",
+        "customers": 5326,
+        "repeat_customers": 153,
+        "rpr_pct": 2.8726999624483667,
+        "ci_low_pct": 2.456932669346416,
+        "ci_high_pct": 3.356403321726939
+      },
+      {
+        "first_value_band": "Q4 highest",
+        "customers": 5356,
+        "repeat_customers": 154,
+        "rpr_pct": 2.8752800597460793,
+        "ci_low_pct": 2.460394200726023,
+        "ci_high_pct": 3.3577180360236603
+      }
+    ],
+    "delivery_band": [
+      {
+        "delivery_band": "0-2 days",
+        "customers": 2831,
+        "repeat_customers": 96,
+        "rpr_pct": 3.3910279053338046,
+        "ci_low_pct": 2.7849081741018242,
+        "ci_high_pct": 4.123470763190475
+      },
+      {
+        "delivery_band": ">2-4 days",
+        "customers": 7687,
+        "repeat_customers": 227,
+        "rpr_pct": 2.9530375959411996,
+        "ci_low_pct": 2.5974578378261954,
+        "ci_high_pct": 3.3556175707220706
+      },
+      {
+        "delivery_band": ">4-6 days",
+        "customers": 7838,
+        "repeat_customers": 222,
+        "rpr_pct": 2.8323551926511867,
+        "ci_low_pct": 2.4875532814023633,
+        "ci_high_pct": 3.2233705403692983
+      },
+      {
+        "delivery_band": ">6 days",
+        "customers": 2910,
+        "repeat_customers": 76,
+        "rpr_pct": 2.611683848797251,
+        "ci_low_pct": 2.0917222286061485,
+        "ci_high_pct": 3.2565986959080737
+      }
+    ]
+  },
+  "diagnostics": {
+    "repeat_vs_one_time": [
+      {
+        "is_repeat": 0,
+        "customers": 24394,
+        "median_followup_days": 332.57759625200003,
+        "median_first_value": 55.299999,
+        "median_delivery_days": 4.0336805555
+      },
+      {
+        "is_repeat": 1,
+        "customers": 3309,
+        "median_followup_days": 525.318915696,
+        "median_first_value": 54.990002,
+        "median_delivery_days": 4.002083333
+      }
+    ],
+    "cohort_year": [
+      {
+        "first_cohort_year": "2019",
+        "customers": 616,
+        "repeat_customers": 8,
+        "rpr_pct": 1.2987012987012987,
+        "ci_low_pct": 0.6595013538844192,
+        "ci_high_pct": 2.5415745338907803
+      },
+      {
+        "first_cohort_year": "2020",
+        "customers": 2109,
+        "repeat_customers": 34,
+        "rpr_pct": 1.6121384542437174,
+        "ci_low_pct": 1.1559339294837245,
+        "ci_high_pct": 2.2443020370932305
+      },
+      {
+        "first_cohort_year": "2021",
+        "customers": 3895,
+        "repeat_customers": 56,
+        "rpr_pct": 1.4377406931964056,
+        "ci_low_pct": 1.108872540380868,
+        "ci_high_pct": 1.8623074121465701
+      },
+      {
+        "first_cohort_year": "2022",
+        "customers": 6545,
+        "repeat_customers": 143,
+        "rpr_pct": 2.1848739495798317,
+        "ci_low_pct": 1.8577426886445692,
+        "ci_high_pct": 2.5681026394818587
+      },
+      {
+        "first_cohort_year": "2023",
+        "customers": 8258,
+        "repeat_customers": 385,
+        "rpr_pct": 4.662145798014047,
+        "ci_low_pct": 4.228124052035779,
+        "ci_high_pct": 5.138330032486974
+      }
+    ],
+    "traffic_by_year": [
+      {
+        "first_cohort_year": "2019",
+        "traffic_source": "Display",
+        "customers": 22,
+        "repeat_customers": 0,
+        "rpr_pct": 0.0
+      },
+      {
+        "first_cohort_year": "2019",
+        "traffic_source": "Email",
+        "customers": 20,
+        "repeat_customers": 0,
+        "rpr_pct": 0.0
+      },
+      {
+        "first_cohort_year": "2019",
+        "traffic_source": "Facebook",
+        "customers": 45,
+        "repeat_customers": 0,
+        "rpr_pct": 0.0
+      },
+      {
+        "first_cohort_year": "2019",
+        "traffic_source": "Organic",
+        "customers": 97,
+        "repeat_customers": 2,
+        "rpr_pct": 2.0618556701030926
+      },
+      {
+        "first_cohort_year": "2019",
+        "traffic_source": "Search",
+        "customers": 432,
+        "repeat_customers": 6,
+        "rpr_pct": 1.3888888888888888
+      },
+      {
+        "first_cohort_year": "2020",
+        "traffic_source": "Display",
+        "customers": 100,
+        "repeat_customers": 0,
+        "rpr_pct": 0.0
+      },
+      {
+        "first_cohort_year": "2020",
+        "traffic_source": "Email",
+        "customers": 96,
+        "repeat_customers": 1,
+        "rpr_pct": 1.0416666666666665
+      },
+      {
+        "first_cohort_year": "2020",
+        "traffic_source": "Facebook",
+        "customers": 126,
+        "repeat_customers": 1,
+        "rpr_pct": 0.7936507936507936
+      },
+      {
+        "first_cohort_year": "2020",
+        "traffic_source": "Organic",
+        "customers": 323,
+        "repeat_customers": 5,
+        "rpr_pct": 1.5479876160990713
+      },
+      {
+        "first_cohort_year": "2020",
+        "traffic_source": "Search",
+        "customers": 1464,
+        "repeat_customers": 27,
+        "rpr_pct": 1.8442622950819672
+      },
+      {
+        "first_cohort_year": "2021",
+        "traffic_source": "Display",
+        "customers": 172,
+        "repeat_customers": 2,
+        "rpr_pct": 1.1627906976744187
+      },
+      {
+        "first_cohort_year": "2021",
+        "traffic_source": "Email",
+        "customers": 180,
+        "repeat_customers": 0,
+        "rpr_pct": 0.0
+      },
+      {
+        "first_cohort_year": "2021",
+        "traffic_source": "Facebook",
+        "customers": 229,
+        "repeat_customers": 3,
+        "rpr_pct": 1.3100436681222707
+      },
+      {
+        "first_cohort_year": "2021",
+        "traffic_source": "Organic",
+        "customers": 597,
+        "repeat_customers": 9,
+        "rpr_pct": 1.507537688442211
+      },
+      {
+        "first_cohort_year": "2021",
+        "traffic_source": "Search",
+        "customers": 2717,
+        "repeat_customers": 42,
+        "rpr_pct": 1.5458225984541774
+      },
+      {
+        "first_cohort_year": "2022",
+        "traffic_source": "Display",
+        "customers": 259,
+        "repeat_customers": 4,
+        "rpr_pct": 1.5444015444015444
+      },
+      {
+        "first_cohort_year": "2022",
+        "traffic_source": "Email",
+        "customers": 318,
+        "repeat_customers": 7,
+        "rpr_pct": 2.20125786163522
+      },
+      {
+        "first_cohort_year": "2022",
+        "traffic_source": "Facebook",
+        "customers": 369,
+        "repeat_customers": 9,
+        "rpr_pct": 2.4390243902439024
+      },
+      {
+        "first_cohort_year": "2022",
+        "traffic_source": "Organic",
+        "customers": 955,
+        "repeat_customers": 25,
+        "rpr_pct": 2.6178010471204187
+      },
+      {
+        "first_cohort_year": "2022",
+        "traffic_source": "Search",
+        "customers": 4644,
+        "repeat_customers": 98,
+        "rpr_pct": 2.1102497846683894
+      },
+      {
+        "first_cohort_year": "2023",
+        "traffic_source": "Display",
+        "customers": 301,
+        "repeat_customers": 22,
+        "rpr_pct": 7.308970099667775
+      },
+      {
+        "first_cohort_year": "2023",
+        "traffic_source": "Email",
+        "customers": 406,
+        "repeat_customers": 20,
+        "rpr_pct": 4.926108374384237
+      },
+      {
+        "first_cohort_year": "2023",
+        "traffic_source": "Facebook",
+        "customers": 491,
+        "repeat_customers": 22,
+        "rpr_pct": 4.480651731160896
+      },
+      {
+        "first_cohort_year": "2023",
+        "traffic_source": "Organic",
+        "customers": 1261,
+        "repeat_customers": 56,
+        "rpr_pct": 4.440919904837431
+      },
+      {
+        "first_cohort_year": "2023",
+        "traffic_source": "Search",
+        "customers": 5799,
+        "repeat_customers": 265,
+        "rpr_pct": 4.569753405759613
+      }
+    ],
+    "standardized_traffic": [
+      {
+        "traffic_source": "Display",
+        "year_standardized_rpr_pct": 3.604299176171791
+      },
+      {
+        "traffic_source": "Email",
+        "year_standardized_rpr_pct": 2.753107639739873
+      },
+      {
+        "traffic_source": "Facebook",
+        "year_standardized_rpr_pct": 2.871200376854847
+      },
+      {
+        "traffic_source": "Organic",
+        "year_standardized_rpr_pct": 3.0250968234914213
+      },
+      {
+        "traffic_source": "Search",
+        "year_standardized_rpr_pct": 2.9537721279725275
+      }
+    ],
+    "standardization_years": [
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "factor_gaps": [
+      {
+        "factor": "traffic_source",
+        "lowest_group": "Email",
+        "highest_group": "Display",
+        "gap_percentage_points": 0.5335904853744777,
+        "low_n": 1020,
+        "high_n": 854,
+        "intervals_overlap": true
+      },
+      {
+        "factor": "first_purchase_category",
+        "lowest_group": "Leggings",
+        "highest_group": "Socks & Hosiery",
+        "gap_percentage_points": 2.44208698101251,
+        "low_n": 274,
+        "high_n": 311,
+        "intervals_overlap": true
+      },
+      {
+        "factor": "first_value_band",
+        "lowest_group": "Q1 lowest",
+        "highest_group": "Q2",
+        "gap_percentage_points": 0.19431610231958896,
+        "low_n": 5361,
+        "high_n": 5380,
+        "intervals_overlap": true
+      },
+      {
+        "factor": "delivery_band",
+        "lowest_group": ">6 days",
+        "highest_group": "0-2 days",
+        "gap_percentage_points": 0.7793440565365537,
+        "low_n": 2910,
+        "high_n": 2831,
+        "intervals_overlap": true
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "finding": "RPR snapshot 11.94%; RPR 90 hari 2.92% pada n=21,423.",
+      "opportunity": "Pembelian kedua masih terbatas dalam horizon 90 hari.",
+      "action": "Uji reminder/penawaran relevan setelah pembelian pertama dengan kelompok kontrol acak; mulai dari timing bin repeat yang teramati.",
+      "reason": "Jeda pembelian memiliki distribusi lebar; mean bukan satu jadwal optimal untuk semua orang.",
+      "expected_impact": "Menguji peningkatan pembelian kedua, tanpa menjanjikan besarnya dampak.",
+      "kpi": "Incremental RPR 90 hari; margin kontribusi; unsubscribe sebagai guardrail.",
+      "evidence_type": "Experiment hypothesis"
+    },
+    {
+      "finding": "Month-1 retention pooled 1.30% dan cohort akhir memiliki follow-up lebih pendek.",
+      "opportunity": "Pelaporan dapat menyamakan belum teramati dengan tidak kembali.",
+      "action": "Gunakan cohort matrix dengan blank untuk periode mendatang; pantau month-1 dan RPR 90 hari pada cohort matang.",
+      "reason": "Denominator dan horizon harus tetap sebanding.",
+      "expected_impact": "Keputusan retention memakai ukuran yang konsisten.",
+      "kpi": "Month-1 active customers/cohort size; repeat90/eligible90; kelengkapan data.",
+      "evidence_type": "Measurement recommendation"
+    },
+    {
+      "finding": "Traffic: Display 3.28% (n=854) vs Email 2.75% (n=1,020); interval dan standardisasi tersedia.",
+      "opportunity": "Sumber akuisisi mungkin memiliki perilaku berbeda, tetapi belum terbukti kausal atau ekonomis.",
+      "action": "Audit atribusi historis dan biaya akuisisi; uji onboarding per sumber sebelum mengalihkan anggaran.",
+      "reason": "Profil snapshot dan cohort mix dapat memengaruhi ranking; CAC/margin belum tersedia.",
+      "expected_impact": "Menentukan apakah personalisasi akuisisi/onboarding layak diterapkan.",
+      "kpi": "Incremental RPR 90 hari, CAC, margin per acquired customer.",
+      "evidence_type": "Experiment hypothesis"
+    },
+    {
+      "finding": "170 pelanggan repeat sebelum/pada delivery; timestamp item memiliki anomali.",
+      "opportunity": "Analisis delivery dapat memakai informasi setelah outcome jika urutan diabaikan.",
+      "action": "Pertahankan analisis landmark dan audit timestamp upstream; ukur sejak created hingga delivered tanpa label terlambat.",
+      "reason": "Tidak ada estimated delivery date dan anomali sumber tidak boleh dikoreksi dengan tebakan.",
+      "expected_impact": "Interpretasi faktor delivery lebih dapat dipertanggungjawabkan.",
+      "kpi": "Timestamp consistency; RPR 90 hari setelah delivery pada risk set yang tepat.",
+      "evidence_type": "Data/measurement recommendation"
+    }
+  ]
+}
