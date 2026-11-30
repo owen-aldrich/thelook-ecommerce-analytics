@@ -8,7 +8,7 @@
 **Code:** lihat notebook 01–03; semua telah dijalankan dengan kernel terpisah dari awal hingga akhir sebelum reorganisasi folder.
 **Actual Findings:** semua angka di dokumen ini berasal dari laporan JSON yang dihasilkan notebook.
 **Conclusion:** empat pertanyaan dapat dijawab secara deskriptif, dengan batasan snapshot dan censoring.
-**Next Steps:** buat dashboard Power BI menggunakan panduan khusus; tidak ada PBIX yang dibuat.
+**Power BI:** file yang diberikan pengguna tersedia di [CustomerRetention_2Pages.pbix](../dashboard/CustomerRetention_2Pages.pbix). Panduan tetap tersedia untuk memahami atau membangun ulang dashboard.
 
 Sales Performance 01–03 dan output sebelumnya dipertahankan. Semua CSV mentah tetap pada `../../../dataset/`.
 Hasil retensi berada di `../outputs/`; grafik di `../images/`.

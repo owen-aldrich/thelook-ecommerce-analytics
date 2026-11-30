@@ -3,7 +3,7 @@
 ## Objective and handoff
 
 Build the stakeholder dashboard in Power BI Desktop after running notebooks **01 → 02 → 03**.
-A dashboard/PBIX is not included. Python performs the analysis; Power BI presents its verified results.
+The supplied Power BI Desktop report is included at [CustomerRetention_2Pages.pbix](../dashboard/CustomerRetention_2Pages.pbix). Python performs the analysis; Power BI presents its verified results.
 Raw data stays in `../../../dataset/`. Import only these files from `../outputs/`:
 
 | File / suggested table | Grain | Purpose |

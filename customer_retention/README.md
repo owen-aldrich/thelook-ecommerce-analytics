@@ -6,7 +6,7 @@
 The second analysis track measures repeat purchasing, monthly cohort retention, time to second purchase,
 and associations with first-purchase characteristics. It has its own notebooks and outputs, separate from [Sales Performance](../sales_performance/README.md).
 It uses **Python, Pandas, NumPy, Matplotlib and Jupyter**; **Power BI** is the presentation handoff.
-No Seaborn or SQL is used in this track. Power BI Desktop dashboard assembly remains a manual next step.
+No Seaborn or SQL is used in this track. The supplied Power BI Desktop report is available at [CustomerRetention_2Pages.pbix](dashboard/CustomerRetention_2Pages.pbix).
 
 ## Business questions and methodology
 
@@ -109,7 +109,7 @@ the existing cohort aggregate. Distinguish zero retention from unobservable peri
 
 See the [Power BI guide](docs/customer_retention_power_bi_guide.md) for DAX, relationships, layout, slicers,
 matrix formatting and acceptance checks. See [methodology, findings and complete column dictionary](docs/customer_retention_methodology.md)
-for detailed learning notes and all four answers. No PBIX has been created.
+for detailed learning notes and all four answers. The supplied PBIX is included in `dashboard/`.
 
 
 ## Folder organization and execution evidence

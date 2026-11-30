@@ -25,7 +25,7 @@ data analyst project/
     |   |-- outputs/
     |   |-- images/
     |   |-- docs/
-    |   `-- dashboard/               # Reserved for a future Power BI dashboard
+    |   `-- dashboard/               # Power BI Desktop report
     `-- customer_retention/
         |-- README.md
         |-- notebooks/
@@ -34,7 +34,8 @@ data analyst project/
         |   `-- 03_customer_retention_analysis.ipynb
         |-- outputs/
         |-- images/
-        `-- docs/
+        |-- docs/
+        `-- dashboard/               # Power BI Desktop report
 ```
 
 ## Run an analysis
@@ -58,7 +59,7 @@ Choose one track and run its notebooks in the local **01 -> 02 -> 03** order, wi
 - Retention: [findings and recommendations](customer_retention/README.md), [methodology and complete dictionary](customer_retention/docs/customer_retention_methodology.md), [Power BI guide](customer_retention/docs/customer_retention_power_bi_guide.md).
 - Retention [verification evidence](customer_retention/outputs/final_verification_report.json) records the original executed analysis and the folder-reorganization audit.
 
-The analyses use Python, Pandas, NumPy, Matplotlib and Jupyter. The active workflow does not use SQL or Seaborn. Power BI data and guides are prepared; dashboards/PBIX files have not been built.
+The analyses use Python, Pandas, NumPy, Matplotlib and Jupyter. The active workflow does not use SQL or Seaborn. Power BI Desktop reports are included: [Sales Performance](sales_performance/dashboard/SalesPerformance.pbix) and [Customer Retention](customer_retention/dashboard/CustomerRetention_2Pages.pbix). These user-supplied files were copied and checksum-verified; their visuals and measures were not revalidated during this update.
 
 ## Verification and limitations
 

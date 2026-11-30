@@ -1,6 +1,6 @@
 # Power BI Import and Modeling Guide
 
-The four CSV files in `../outputs/` (relative to this guide) contain actual prepared/analysed data, not dashboard mockups. Notebook 01 validates the raw sources, notebook 02 writes sales_transactions.csv, and notebook 03 generates the three summary CSVs. Run them in that order. No `.pbix` file or published dashboard has been created.
+The four CSV files in `../outputs/` (relative to this guide) contain actual prepared/analysed data, not dashboard mockups. Notebook 01 validates the raw sources, notebook 02 writes sales_transactions.csv, and notebook 03 generates the three summary CSVs. Run them in that order. The supplied Power BI Desktop report is included at [SalesPerformance.pbix](../dashboard/SalesPerformance.pbix). This guide remains the reference for importing and rebuilding the report.
 
 ## Import
 

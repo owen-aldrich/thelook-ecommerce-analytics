@@ -48,7 +48,7 @@ Raw UTC date coverage is **2019-01-06 05:30:00 through 2024-01-17 19:46:14.31614
 - **Decimal/NumPy:** consistent six-decimal money precision and exact integer-unit sums.
 - **Matplotlib:** five actual analysis charts.
 - **VS Code/Jupyter:** three readable, independently executable notebooks.
-- **Power BI:** next step; dashboard not yet built.
+- **Power BI:** [SalesPerformance.pbix](dashboard/SalesPerformance.pbix) is included.
 
 ```text
 sales_performance/
@@ -83,7 +83,7 @@ Two product names and 24 brands are blank and retained because these fields are 
 
 ## 7. Data Cleaning & Transformation
 
-Notebook 02 follows **review findings → clean working copies → revalidate → transform → export**. Only edge-whitespace removal on status/category labels is automatic and audited (0 changed values on this snapshot). Missing prices, impossible dates, and duplicate identifiers require justified corrections in the cleaning cell; values are not invented and records are not automatically dropped. The post-cleaning assert is the gate to transformation and export.
+Notebook 02 follows **review findings → clean working copies → revalidate → transform → export**. No cleaning corrections are applied on this snapshot because validation found no issues in the required fields. There is no automatic edge-whitespace removal; corrections must address verified findings and be recorded in the cleaning log. Missing prices, impossible dates, and duplicate identifiers require justified corrections in the cleaning cell; values are not invented and records are not automatically dropped. The post-cleaning assert is the gate to transformation and export.
 
 Transformation steps after that gate:
 
@@ -168,12 +168,12 @@ python -m pip install -r ../requirements.txt
 
 The notebooks use separate kernels and explicit file handoffs; never rely on variables from another open notebook. If raw data changes, rerun **01 → 02 → 03**. If the prepared CSV is edited, rerun 02 rather than bypassing its checksum check. Stage 01 writes its initial report even when value issues exist. Stage 02 marks its report in_progress while running, writes needs_review if post-cleaning checks fail, and writes a passed report plus transaction CSV only after preparation succeeds. Stage 03 writes only its three summaries, charts, and analysis report. Do not bypass a failed post-cleaning gate or overwrite the raw sources.
 
-No database, helper scripts, notebook generators, or pre-existing transaction CSV is needed for a full ordered run. Original raw CSVs are never modified. Outputs/reports are regenerated at their owning stage. The earlier combined notebook is preserved in the verified backup outside the portfolio folder. The Power BI dashboard remains to be created.
+No database, helper scripts, notebook generators, or pre-existing transaction CSV is needed for a full ordered run. Original raw CSVs are never modified. Outputs/reports are regenerated at their owning stage. The earlier combined notebook is preserved in the verified backup outside the portfolio folder. The supplied Power BI Desktop report is available at [SalesPerformance.pbix](dashboard/SalesPerformance.pbix).
 
 
 
 ## Folder organization and execution evidence
 
-This analysis is self-contained under `sales_performance/`: notebooks, outputs, images, docs and the reserved dashboard folder. The raw dataset is shared at `../../dataset/`; Python dependencies are shared in `../requirements.txt`. Notebook numbering is local to this analysis. See the [project overview](../README.md) for both analysis tracks.
+This analysis is self-contained under `sales_performance/`: notebooks, outputs, images, docs and the dashboard folder. The raw dataset is shared at `../../dataset/`; Python dependencies are shared in `../requirements.txt`. Notebook numbering is local to this analysis. See the [project overview](../README.md) for both analysis tracks.
 
 The existing notebook results were produced before the folder reorganization. After reorganization, notebook paths and documentation links were checked statically; the complete Sales pipeline was not rerun as part of the folder move. Business calculations and existing analysis outputs were preserved.
